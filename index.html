@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noruel Alova Basa — Social Media Manager & Short-Form Content Strategist</title>
+  <meta name="description" content="Social Media Manager & Short-Form Content Strategist specializing in high-retention Reels, cohesive brand kits, and organized content calendars." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAF9F6',
+            paper: '#FFFFFF',
+            ink: '#141413',
+            muted: '#575550',
+            borderWarm: '#E6E2DA',
+            accent: '#1B5E4B',
+            accentHover: '#144738',
+            accentSoft: '#EBF4F1',
+            terracotta: '#C85A32',
+            terracottaSoft: '#FBF0EC',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #141413;
+      -webkit-font-smoothing: antialiased;
+    }
+    .card-lift {
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px -10px rgba(20, 20, 19, 0.08);
+      border-color: #CFC9BE;
+    }
+  </style>
+</head>
+<body class="font-sans selection:bg-accentSoft selection:text-accent">
+
+  <!-- Toast Notification (replaces alert) -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 rounded-xl bg-ink px-4 py-3 text-sm font-medium text-white shadow-xl transition-all">
+    <span class="inline-block h-2 w-2 rounded-full bg-emerald-400"></span>
+    <span id="toast-message">Copied to clipboard</span>
+  </div>
+
+  <!-- Sticky Editorial Header -->
+  <header class="sticky top-0 z-40 border-b border-borderWarm bg-cream/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-ink font-display text-sm font-bold text-white transition-colors group-hover:bg-accent">
+          NB
+        </span>
+        <div>
+          <span class="block font-display text-sm font-bold tracking-tight text-ink sm:text-base">Noruel Alova Basa</span>
+          <span class="hidden text-xs text-muted sm:block">Social Media Manager</span>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-medium text-muted md:flex">
+        <a href="#start-here" class="text-ink font-semibold hover:text-accent transition-colors">Start Here</a>
+        <a href="#work-library" class="hover:text-ink transition-colors">Work Samples (15)</a>
+        <a href="#experience" class="hover:text-ink transition-colors">Experience</a>
+        <a href="#toolkit" class="hover:text-ink transition-colors">Toolkit & Credentials</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button onclick="copyEmail()" class="hidden sm:inline-flex items-center gap-1.5 rounded-xl border border-borderWarm bg-paper px-3.5 py-2 text-xs font-semibold text-ink hover:bg-stone-100 transition-colors">
+          <svg class="h-3.5 w-3.5 text-muted" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copy Email
+        </button>
+        <a href="#contact" class="inline-flex items-center justify-center rounded-xl bg-accent px-4 py-2 text-xs font-semibold text-white shadow-sm hover:bg-accentHover transition-colors sm:text-sm">
+          Work With Me
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section: 30-Second Value Pitch -->
+    <section class="border-b border-borderWarm bg-gradient-to-b from-paper to-cream pt-12 pb-14 sm:pt-16 sm:pb-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
+          <div class="lg:col-span-8">
+            <div class="mb-5 inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-200 bg-accentSoft px-3.5 py-1.5 text-xs font-semibold text-accent">
+              <span class="h-2 w-2 rounded-full bg-accent animate-pulse"></span>
+              Available for Freelance, Retainer & Full-Time Social Media Roles
+            </div>
+
+            <h1 class="font-display text-3xl font-extrabold tracking-tight text-ink sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
+              Social Media Manager &amp; Short-Form Content Strategist
+            </h1>
+
+            <p class="mt-5 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
+              I help businesses and consumer brands build consistent audience engagement, scroll-stopping visual identity, and predictable content pipelines through <strong class="font-semibold text-ink">high-retention Reels, modular brand kits, and organized content calendars</strong>.
+            </p>
+
+            <!-- Primary CTAs -->
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#start-here" class="inline-flex items-center gap-2 rounded-xl bg-ink px-5 py-3.5 text-sm font-semibold text-white shadow-sm hover:bg-accent transition-colors">
+                Start Here: 3 Featured Proof Pieces
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+
+              <a href="mailto:noruelbasa13@gmail.com?subject=Social%20Media%20Manager%20Opportunity" class="inline-flex items-center gap-2 rounded-xl border border-borderWarm bg-paper px-5 py-3.5 text-sm font-semibold text-ink hover:border-ink transition-colors">
+                Email Noruel
+              </a>
+
+              <a href="https://norueeel.github.io/pricing/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-xl border border-borderWarm bg-paper px-4 py-3 text-sm font-semibold text-ink hover:border-accent hover:text-accent transition-colors">
+                Packages &amp; Rates ↗
+              </a>
+
+              <a href="https://basanoruelporfolio.my.canva.site/creative-portfolio-nab" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-3 text-sm font-medium text-muted hover:text-ink transition-colors">
+                Social Media Creative Portfolio ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- At-a-Glance Recruiter / Client Snapshot Card -->
+          <div class="lg:col-span-4">
+            <div class="rounded-2xl border border-borderWarm bg-paper p-6 shadow-sm">
+              <p class="text-xs font-bold uppercase tracking-wider text-muted">30-Second Hiring Snapshot</p>
+              <ul class="mt-4 space-y-3.5 text-sm">
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-accentSoft text-xs font-bold text-accent">1</span>
+                  <div>
+                    <span class="font-semibold text-ink">Short-Form Video &amp; Reels</span>
+                    <p class="text-xs text-muted">Hook-driven editing in CapCut Pro built for watch time &amp; local/brand reach.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-accentSoft text-xs font-bold text-accent">2</span>
+                  <div>
+                    <span class="font-semibold text-ink">Carousels &amp; Brand Kits</span>
+                    <p class="text-xs text-muted">Cohesive Canva &amp; Photoshop systems across food, fitness, pet &amp; lifestyle niches.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-accentSoft text-xs font-bold text-accent">3</span>
+                  <div>
+                    <span class="font-semibold text-ink">Content Calendars &amp; Ops</span>
+                    <p class="text-xs text-muted">Structured Google Sheets schedules &amp; Trello boards for zero missed posts.</p>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="mt-5 border-t border-borderWarm pt-4 flex items-center justify-between text-xs text-muted">
+                <span>15+ Live Portfolio Artifacts</span>
+                <span class="font-semibold text-accent">Certified SMM &amp; VA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- START HERE: 3 Featured Proof Pieces (Goal -> Execution -> Outcome/Takeaway) -->
+    <section id="start-here" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <span class="inline-flex items-center gap-1.5 rounded-lg bg-terracottaSoft px-3 py-1 text-xs font-bold uppercase tracking-wider text-terracotta">
+              Start Here — Quick Evaluation
+            </span>
+            <h2 class="mt-3 font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+              3 Core Proof Pieces
+            </h2>
+            <p class="mt-2 max-w-2xl text-sm text-muted sm:text-base">
+              Short on time? Review one flagship example from each core discipline—short-form video, visual brand systems, and content planning—structured by Goal, Execution, and Takeaway.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
+          <!-- Proof Piece 1: Short-Form Video / Reels -->
+          <article class="card-lift flex flex-col justify-between rounded-2xl border border-borderWarm bg-paper p-6 sm:p-7">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg bg-accentSoft px-2.5 py-1 text-xs font-bold text-accent">01 · Short-Form Video &amp; Reels</span>
+                <span class="text-xs font-medium text-muted">CapCut Pro · Meta</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-ink">
+                Dumbo’s Pet Hub &amp; Services — Reels Growth Showcase
+              </h3>
+              <p class="mt-1 text-xs font-medium text-muted">Facebook Page Growth &amp; Local Community Engagement</p>
+
+              <div class="mt-5 space-y-3.5 border-t border-borderWarm pt-4 text-sm">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">Goal</span>
+                  <p class="mt-0.5 text-muted leading-relaxed">
+                    Increase Facebook page engagement, grow local followers, and turn casual viewers into active store inquiries through relatable short-form Reels.
+                  </p>
+                </div>
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-ink">Execution</span>
+                  <p class="mt-0.5 text-muted leading-relaxed">
+                    Filmed on-site pet &amp; product stories, edited punchy 3-second hooks, captions, and rhythmic pacing in CapCut Pro, and published consistently.
+                  </p>
+                </div>
+                <div class="rounded-xl bg-cream p-3.5 border border-borderWarm/70">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-accent">Outcome &amp; Takeaway</span>
+                  <p class="mt-0.5 text-xs font-medium text-ink leading-relaxed">
+                    Boosted organic Facebook reach, gained steady local followers, and drove consistent walk-in and inbox engagement.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 flex items-center gap-2.5 pt-2">
+              <a href="https://basanoruelporfolio.my.canva.site/dumbos-pet-hub-and-services" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-ink px-4 py-2.5 text-xs font-semibold text-white hover:bg-accent transition-colors">
+                View Live Reels Showcase ↗
+              </a>
+              <button onclick="openCaseModal('reels-showcase')" class="inline-flex items-center justify-center rounded-xl border border-borderWarm px-3.5 py-2.5 text-xs font-semibold text-ink hover:bg-cream transition-colors">
+                Notes
+              </button>
+            </div>
+          </article>
+
+          <!-- Proof Piece 2: Carousel & Brand Kit System -->
+          <article class="card-lift flex flex-col justify-between rounded-2xl border border-borderWarm bg-paper p-6 sm:p-7">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg bg-accentSoft px-2.5 py-1 text-xs font-bold text-accent">02 · Carousel &amp; Brand Kit</span>
+                <span class="text-xs font-medium text-muted">Canva · 8 Live Links</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-ink">
+                Multi-Niche Brand Kits &amp; Swipeable Carousel Decks
+              </h3>
+              <p class="mt-1 text-xs font-medium text-muted">Ember &amp; Crumb · Kinetic Pulse · Verdant &amp; Co. · Pawsome Trails</p>
+
+              <div class="mt-5 space-y-3 border-t border-borderWarm pt-4 text-sm">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">Goal → Execution</span>
+                  <p class="mt-0.5 text-xs text-muted leading-relaxed">
+                    Built 4 modular Canva Brand Kits and 4 swipeable carousel decks engineered for saves, shares, and cohesive feed aesthetics across food, fitness, wellness &amp; pet niches.
+                  </p>
+                </div>
+
+                <!-- Direct Quick-Launch Links for all 4 Brand Kits -->
+                <div class="rounded-xl bg-cream p-3 border border-borderWarm/80">
+                  <span class="block text-[10px] font-bold uppercase tracking-wider text-ink mb-2">Direct Canva Brand Kits (4)</span>
+                  <div class="grid grid-cols-2 gap-1.5 text-[11px] font-semibold">
+                    <a href="https://www.canva.com/brand/brand-templates/EAHb1zT9bG4" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-2.5 py-1.5 text-ink hover:border-accent hover:text-accent transition-colors">
+                      <span>Ember &amp; Crumb</span><span>↗</span>
+                    </a>
+                    <a href="https://www.canva.com/brand/brand-templates/EAHb1r8MDOw" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-2.5 py-1.5 text-ink hover:border-accent hover:text-accent transition-colors">
+                      <span>Kinetic Pulse</span><span>↗</span>
+                    </a>
+                    <a href="https://www.canva.com/brand/brand-templates/EAHb1Q08uL4" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-2.5 py-1.5 text-ink hover:border-accent hover:text-accent transition-colors">
+                      <span>Verdant &amp; Co.</span><span>↗</span>
+                    </a>
+                    <a href="https://www.canva.com/brand/brand-templates/EAHb2gxt0KI" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-2.5 py-1.5 text-ink hover:border-accent hover:text-accent transition-colors">
+                      <span>Pawsome Trails</span><span>↗</span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Direct Quick-Launch Links for all 4 Carousel Decks -->
+                <div class="rounded-xl bg-cream p-3 border border-borderWarm/80">
+                  <span class="block text-[10px] font-bold uppercase tracking-wider text-accent mb-2">Direct Carousel Decks (4)</span>
+                  <div class="grid grid-cols-2 gap-1.5 text-[11px] font-semibold">
+                    <a href="https://basanoruelporfolio.my.canva.site/ember-crumb-carousel-post" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-2.5 py-1.5 text-ink hover:border-accent hover:text-accent transition-colors">
+                      <span>Ember Carousel</span><span>↗</span>
+                    </a>
+                    <a href="https://basanoruelporfolio.my.canva.site/kinetic-pulse-carousel-post" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-2.5 py-1.5 text-ink hover:border-accent hover:text-accent transition-colors">
+                      <span>Kinetic Carousel</span><span>↗</span>
+                    </a>
+                    <a href="https://basanoruelporfolio.my.canva.site/verdant-co-carousel-post" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-2.5 py-1.5 text-ink hover:border-accent hover:text-accent transition-colors">
+                      <span>Verdant Carousel</span><span>↗</span>
+                    </a>
+                    <a href="https://basanoruelporfolio.my.canva.site/pawsome-trails-carousel-post" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-2.5 py-1.5 text-ink hover:border-accent hover:text-accent transition-colors">
+                      <span>Pawsome Carousel</span><span>↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5 flex items-center gap-2.5 pt-2">
+              <button onclick="openCaseModal('brand-carousel-system')" class="w-full rounded-xl bg-ink px-4 py-2.5 text-xs font-semibold text-white hover:bg-accent transition-colors">
+                Inspect Strategy Breakdown
+              </button>
+            </div>
+          </article>
+
+          <!-- Proof Piece 3: Content Calendar & Production Workflow -->
+          <article class="card-lift flex flex-col justify-between rounded-2xl border border-borderWarm bg-paper p-6 sm:p-7">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg bg-accentSoft px-2.5 py-1 text-xs font-bold text-accent">03 · Content Calendar &amp; Ops</span>
+                <span class="text-xs font-medium text-muted">Google Sheets · Trello</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-ink">
+                Monthly Content Calendars &amp; Trello Production Hub
+              </h3>
+              <p class="mt-1 text-xs font-medium text-muted">3 Live Editorial Spreadsheets + 1 Live Trello Pipeline</p>
+
+              <div class="mt-5 space-y-3.5 border-t border-borderWarm pt-4 text-sm">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">Goal → Outcome</span>
+                  <p class="mt-0.5 text-xs text-muted leading-relaxed">
+                    Replaced posting guesswork with pillar-balanced Google Sheets calendars (hooks, captions, hashtags, CTAs) synced to a stage-gated Trello approval board.
+                  </p>
+                </div>
+
+                <!-- Direct Quick-Launch Links for Calendars & Trello -->
+                <div class="rounded-xl bg-cream p-3.5 border border-borderWarm/80 space-y-2">
+                  <span class="block text-[10px] font-bold uppercase tracking-wider text-ink">Open Live Calendars &amp; Board Directly</span>
+                  <a href="https://docs.google.com/spreadsheets/d/1BDxKaAT6ZXuIpnNWw6SBR2X13Dfcla-iA8xO6K684jg/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-3 py-2 text-xs font-semibold text-ink hover:border-accent hover:text-accent transition-colors">
+                    <span>1. Verdant &amp; Co. Content Calendar (Sheets)</span>
+                    <span class="text-accent">Open ↗</span>
+                  </a>
+                  <a href="https://docs.google.com/spreadsheets/d/1KqHqwFvLjyuKp-nFR9v5eFPuJsf_0ctTjhmsRU99Xrw/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-3 py-2 text-xs font-semibold text-ink hover:border-accent hover:text-accent transition-colors">
+                    <span>2. Kinetic Pulse Content Calendar (Sheets)</span>
+                    <span class="text-accent">Open ↗</span>
+                  </a>
+                  <a href="https://docs.google.com/spreadsheets/d/1GJMG7VnwfMlfnM8fabArmsgp0iTMVBP48Ig9ga84dCo/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-3 py-2 text-xs font-semibold text-ink hover:border-accent hover:text-accent transition-colors">
+                    <span>3. Pawsome Trails Content Calendar (Sheets)</span>
+                    <span class="text-accent">Open ↗</span>
+                  </a>
+                  <a href="https://trello.com/b/IrJIZ46p" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-accent/30 bg-accentSoft/60 px-3 py-2 text-xs font-bold text-accent hover:bg-accent hover:text-white transition-colors">
+                    <span>4. Client Ops &amp; Production Hub (Trello)</span>
+                    <span>Open ↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5 flex items-center gap-2.5 pt-2">
+              <button onclick="openCaseModal('calendar-workflow')" class="w-full rounded-xl bg-ink px-4 py-2.5 text-xs font-semibold text-white hover:bg-accent transition-colors">
+                Inspect Workflow Breakdown
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Filterable Social Media Work Library (All 15 SMM Artifacts) -->
+    <section id="work-library" class="border-t border-borderWarm bg-paper py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-accent">Complete Social Media Archive</span>
+            <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+              Explore All 15 Social Media Work Samples
+            </h2>
+            <p class="mt-2 max-w-2xl text-sm text-muted">
+              Filter by deliverable type to inspect specific content calendars, Canva brand kits, carousel decks, video/Reels portfolios, and production workflows.
+            </p>
+          </div>
+
+          <button onclick="openLinkManager()" class="self-start md:self-auto inline-flex items-center gap-1.5 rounded-xl border border-borderWarm bg-cream px-3.5 py-2 text-xs font-semibold text-muted hover:text-ink transition-colors" title="Customize direct Google Sheet / Canva URLs">
+            <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+            Manage Direct Links
+          </button>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div id="filter-bar" class="mt-8 flex flex-wrap gap-2">
+          <button data-filter="all" class="filter-btn active rounded-xl bg-ink px-4 py-2 text-xs font-semibold text-white transition-colors">
+            All Samples (16)
+          </button>
+          <button data-filter="calendars" class="filter-btn rounded-xl border border-borderWarm bg-cream px-4 py-2 text-xs font-semibold text-muted hover:text-ink transition-colors">
+            Content Calendars (3)
+          </button>
+          <button data-filter="brand-kits" class="filter-btn rounded-xl border border-borderWarm bg-cream px-4 py-2 text-xs font-semibold text-muted hover:text-ink transition-colors">
+            Brand Kits (4)
+          </button>
+          <button data-filter="carousels" class="filter-btn rounded-xl border border-borderWarm bg-cream px-4 py-2 text-xs font-semibold text-muted hover:text-ink transition-colors">
+            Carousels &amp; Decks (4)
+          </button>
+          <button data-filter="video" class="filter-btn rounded-xl border border-borderWarm bg-cream px-4 py-2 text-xs font-semibold text-muted hover:text-ink transition-colors">
+            Video, Graphics &amp; Reels (4)
+          </button>
+          <button data-filter="workflow" class="filter-btn rounded-xl border border-borderWarm bg-cream px-4 py-2 text-xs font-semibold text-muted hover:text-ink transition-colors">
+            Workflow &amp; Ops (1)
+          </button>
+        </div>
+
+        <!-- Artifacts Grid -->
+        <div id="artifacts-grid" class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Populated cleanly via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Relevant Social Media & Marketing Experience -->
+    <section id="experience" class="border-t border-borderWarm bg-cream py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-wider text-accent">Track Record</span>
+          <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+            Social Media &amp; Content Experience
+          </h2>
+          <p class="mt-2 text-sm text-muted sm:text-base">
+            Focused experience spanning organic community growth, short-form video production, brand identity design, and conversion-focused social campaigns.
+          </p>
+        </div>
+
+        <div class="mt-10 space-y-5">
+          <!-- Role 1 -->
+          <div class="rounded-2xl border border-borderWarm bg-paper p-6 sm:p-7">
+            <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+              <div>
+                <h3 class="font-display text-lg font-bold text-ink">Freelance Social Media Manager &amp; Multimedia Content Strategist</h3>
+                <p class="text-sm font-medium text-accent">Independent Client Roster (Retail, Lifestyle, Fitness &amp; E-Commerce)</p>
+              </div>
+              <span class="inline-flex self-start rounded-lg bg-cream border border-borderWarm px-3 py-1 text-xs font-semibold text-muted">
+                March 2023 – Present
+              </span>
+            </div>
+            <ul class="mt-4 grid grid-cols-1 gap-2.5 text-sm text-muted sm:grid-cols-2">
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"></span>
+                <span>Build structured monthly content calendars with hook-driven copywriting, pillar balancing, and clear CTAs across Instagram, Facebook, and TikTok.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"></span>
+                <span>Design reusable Canva brand kits and high-save carousel decks tailored to each client’s visual identity and audience niche.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"></span>
+                <span>Edit short-form vertical videos and promotional Reels using CapCut Pro and Adobe Photoshop to maximize watch time and shareability.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"></span>
+                <span>Manage client review pipelines in Trello and Google Workspace so every asset moves smoothly from concept to scheduled publishing.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="rounded-2xl border border-borderWarm bg-paper p-6 sm:p-7">
+            <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+              <div>
+                <h3 class="font-display text-lg font-bold text-ink">Social Media Manager &amp; Content Creator</h3>
+                <p class="text-sm font-medium text-accent">Dumbo’s Pet Hub and Services</p>
+              </div>
+              <span class="inline-flex self-start rounded-lg bg-cream border border-borderWarm px-3 py-1 text-xs font-semibold text-muted">
+                February 2024 – March 2025
+              </span>
+            </div>
+            <ul class="mt-4 grid grid-cols-1 gap-2.5 text-sm text-muted sm:grid-cols-2">
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"></span>
+                <span>Planned, filmed, edited, and scheduled promotional Reels and product spotlights to grow local community reach and brand awareness.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"></span>
+                <span>Turned customer-facing product knowledge into relatable social content that encouraged store visits, repeat buyers, and direct page inquiries.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toolkit & Verified Credentials -->
+    <section id="toolkit" class="border-t border-borderWarm bg-paper py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-12">
+          <!-- Stack -->
+          <div class="lg:col-span-7">
+            <span class="text-xs font-bold uppercase tracking-wider text-accent">Daily Stack</span>
+            <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+              Social Media &amp; Creative Toolkit
+            </h2>
+
+            <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div class="rounded-2xl border border-borderWarm bg-cream p-5">
+                <h3 class="font-display text-sm font-bold text-ink">Video &amp; Visual Production</h3>
+                <div class="mt-3 flex flex-wrap gap-1.5">
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">CapCut Pro</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Canva</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Adobe Photoshop</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Reels &amp; Shorts Editing</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Brand Kits</span>
+                </div>
+              </div>
+
+              <div class="rounded-2xl border border-borderWarm bg-cream p-5">
+                <h3 class="font-display text-sm font-bold text-ink">Strategy &amp; Publishing</h3>
+                <div class="mt-3 flex flex-wrap gap-1.5">
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Meta Business Suite</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Content Calendars</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Hook &amp; Caption Copy</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Carousel Storytelling</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Community Management</span>
+                </div>
+              </div>
+
+              <div class="rounded-2xl border border-borderWarm bg-cream p-5 sm:col-span-2">
+                <h3 class="font-display text-sm font-bold text-ink">AI Acceleration, Workflow &amp; Lead Capture</h3>
+                <div class="mt-3 flex flex-wrap gap-1.5">
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Trello Production Boards</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">Google Sheets &amp; Workspace</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">ChatGPT / Gemini / Claude</span>
+                  <span class="rounded-lg bg-paper border border-borderWarm px-2.5 py-1 text-xs font-medium text-ink">GoHighLevel &amp; HubSpot CRM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications -->
+          <div class="lg:col-span-5">
+            <span class="text-xs font-bold uppercase tracking-wider text-accent">Verified Training</span>
+            <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+              Credentials &amp; Certificates
+            </h2>
+            <p class="mt-1.5 text-xs text-muted">Click any credential below to inspect the official certificate.</p>
+
+            <div class="mt-5 space-y-4">
+              <!-- Certificate 1: Social Media Management Course (The Social Armi) -->
+              <div onclick="openCertificateModal('smm')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openCertificateModal('smm')" class="card-lift group cursor-pointer rounded-2xl border border-borderWarm bg-cream p-5 text-left transition-all hover:border-accent">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-md bg-fuchsia-100 px-2.5 py-0.5 text-[11px] font-bold text-fuchsia-900">The Social Armi</span>
+                  <span class="text-xs font-medium text-muted">Nov 26, 2026</span>
+                </div>
+                <h3 class="mt-2.5 font-display text-base font-bold text-ink group-hover:text-accent transition-colors">
+                  Social Media Management Course
+                </h3>
+                <p class="mt-1 text-xs text-muted">
+                  8-hour intensive covering Social Media Growth Strategy, Content Creation, Graphic Design &amp; Hashtag Research.
+                </p>
+                <div class="mt-4 flex items-center justify-between border-t border-borderWarm pt-3">
+                  <span class="text-[11px] font-medium text-muted">Instructor: Armi Antoniette Valentin</span>
+                  <span class="inline-flex items-center gap-1 rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-white group-hover:bg-accent transition-colors">
+                    <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                    View Certificate
+                  </span>
+                </div>
+              </div>
+
+              <!-- Certificate 2: Ultimate Virtual Assistant Course (Kurso.ph) -->
+              <div onclick="openCertificateModal('va')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openCertificateModal('va')" class="card-lift group cursor-pointer rounded-2xl border border-borderWarm bg-cream p-5 text-left transition-all hover:border-accent">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-md bg-accentSoft px-2.5 py-0.5 text-[11px] font-bold text-accent">ID: KP-10954955424056</span>
+                  <span class="text-xs font-medium text-muted">Dec 04, 2026</span>
+                </div>
+                <h3 class="mt-2.5 font-display text-base font-bold text-ink group-hover:text-accent transition-colors">
+                  Ultimate Virtual Assistant Course
+                </h3>
+                <p class="mt-1 text-xs text-muted">
+                  Issued by Kurso.ph — Client operations, remote workflow systems, scheduling, and digital content administration.
+                </p>
+                <div class="mt-4 flex items-center justify-between border-t border-borderWarm pt-3">
+                  <span class="text-[11px] font-medium text-muted">Founder: Coach Rene Paolo</span>
+                  <span class="inline-flex items-center gap-1 rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-white group-hover:bg-accent transition-colors">
+                    <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                    View Certificate
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Next Step CTA -->
+    <section id="contact" class="border-t border-borderWarm bg-ink py-16 text-white sm:py-20">
+      <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+        <span class="inline-block rounded-full bg-white/10 px-3.5 py-1 text-xs font-semibold text-emerald-300">
+          Ready to Elevate Your Social Presence?
+        </span>
+        <h2 class="mt-4 font-display text-2xl font-extrabold tracking-tight sm:text-4xl">
+          Let’s turn your social channels into a consistent growth engine.
+        </h2>
+        <p class="mx-auto mt-3 max-w-xl text-sm text-stone-300 sm:text-base">
+          Need a reliable Social Media Manager for short-form Reels, cohesive brand visuals, and an organized monthly calendar? Reach out directly—I reply within 24 hours.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+          <a href="mailto:noruelbasa13@gmail.com?subject=Social%20Media%20Management%20Inquiry" class="inline-flex items-center gap-2 rounded-xl bg-accent px-6 py-3.5 text-sm font-semibold text-white shadow-lg hover:bg-accentHover transition-colors">
+            Email noruelbasa13@gmail.com
+          </a>
+          <button onclick="copyEmail()" class="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/5 px-5 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors">
+            Copy Email Address
+          </button>
+          <a href="https://basanoruelporfolio.my.canva.site/creative-portfolio-nab" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-xl border border-white/20 bg-white/5 px-5 py-3.5 text-sm font-semibold text-stone-200 hover:bg-white/10 transition-colors">
+            Social Media Creative Portfolio ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-borderWarm bg-cream py-8 text-center text-xs text-muted">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>© <span id="year"></span> Noruel Alova Basa — Social Media Manager &amp; Short-Form Content Strategist.</p>
+      <p>Valladolid, Negros Occidental, Philippines · <button onclick="copyEmail()" class="underline hover:text-ink">noruelbasa13@gmail.com</button></p>
+    </div>
+  </footer>
+
+  <!-- Case Breakdown Modal -->
+  <div id="case-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/60 p-4 backdrop-blur-xs">
+    <div class="relative w-full max-w-xl rounded-2xl border border-borderWarm bg-paper p-6 shadow-2xl sm:p-7">
+      <button onclick="closeCaseModal()" aria-label="Close modal" class="absolute right-4 top-4 rounded-lg p-2 text-muted hover:bg-cream hover:text-ink">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+
+      <span id="modal-badge" class="inline-block rounded-lg bg-accentSoft px-2.5 py-1 text-xs font-bold text-accent"></span>
+      <h3 id="modal-title" class="mt-3 font-display text-xl font-extrabold text-ink sm:text-2xl"></h3>
+      <p id="modal-subtitle" class="mt-1 text-xs font-medium text-muted"></p>
+
+      <div class="mt-5 space-y-4 border-t border-borderWarm pt-4 text-sm">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">The Goal</span>
+          <p id="modal-goal" class="mt-1 text-muted leading-relaxed"></p>
+        </div>
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-ink">What Was Built &amp; Executed</span>
+          <p id="modal-execution" class="mt-1 text-muted leading-relaxed"></p>
+        </div>
+        <div class="rounded-xl border border-borderWarm bg-cream p-4">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-accent">Client Takeaway &amp; Impact</span>
+          <p id="modal-outcome" class="mt-1 text-xs font-medium text-ink leading-relaxed"></p>
+        </div>
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-muted">Tools &amp; Deliverables</span>
+          <p id="modal-tools" class="mt-1 text-xs font-semibold text-ink"></p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-end">
+        <button onclick="closeCaseModal()" class="rounded-xl bg-ink px-5 py-2.5 text-xs font-semibold text-white hover:bg-accent transition-colors">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Direct Link Customizer Modal (Lets Noruel paste direct Google Sheets / Canva URLs anytime) -->
+  <div id="link-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/60 p-4 backdrop-blur-xs">
+    <div class="relative flex max-h-[85vh] w-full max-w-2xl flex-col rounded-2xl border border-borderWarm bg-paper p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 border-b border-borderWarm pb-4">
+        <div>
+          <h3 class="font-display text-lg font-bold text-ink">Customize Direct Artifact Links</h3>
+          <p class="mt-1 text-xs text-muted">
+            Paste your direct Google Sheets, Canva, or Trello URLs below so each card opens straight to the file (saved in your browser).
+          </p>
+        </div>
+        <button onclick="closeLinkManager()" class="rounded-lg p-1.5 text-muted hover:bg-cream hover:text-ink">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div id="link-inputs-container" class="mt-4 flex-1 space-y-3 overflow-y-auto pr-1">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="mt-4 flex items-center justify-between border-t border-borderWarm pt-4">
+        <button onclick="resetCustomLinks()" class="text-xs font-semibold text-terracotta hover:underline">
+          Reset to Default Hub
+        </button>
+        <div class="flex gap-2">
+          <button onclick="closeLinkManager()" class="rounded-xl border border-borderWarm px-4 py-2 text-xs font-semibold text-muted hover:text-ink">
+            Cancel
+          </button>
+          <button onclick="saveCustomLinks()" class="rounded-xl bg-accent px-4 py-2 text-xs font-semibold text-white hover:bg-accentHover">
+            Save Links
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certificate Lightbox Modal -->
+  <div id="cert-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/75 p-3 sm:p-6 backdrop-blur-xs">
+    <div class="relative flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-borderWarm bg-paper shadow-2xl">
+      <!-- Top Controls Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-borderWarm bg-cream px-5 py-3.5">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500"></span>
+          <h3 id="cert-modal-header" class="font-display text-sm font-bold text-ink sm:text-base">Verified Certificate</h3>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Switch between both certificates directly inside modal -->
+          <button id="tab-cert-smm" onclick="openCertificateModal('smm')" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors">
+            SMM Course
+          </button>
+          <button id="tab-cert-va" onclick="openCertificateModal('va')" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors">
+            Ultimate VA
+          </button>
+
+          <!-- Upload custom image/PDF file option -->
+          <label class="cursor-pointer inline-flex items-center gap-1.5 rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs font-semibold text-ink hover:bg-stone-100 transition-colors" title="Attach your local JPG, PNG, or PDF certificate file">
+            <svg class="h-3.5 w-3.5 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+            <span id="cert-upload-label">Attach File</span>
+            <input id="cert-file-input" type="file" accept="image/*,application/pdf" class="hidden" onchange="handleCertificateUpload(event)" />
+          </label>
+
+          <button id="cert-clear-upload-btn" onclick="clearUploadedCertificate()" class="hidden rounded-lg border border-terracotta/30 bg-terracottaSoft px-2.5 py-1.5 text-xs font-semibold text-terracotta hover:bg-terracotta hover:text-white transition-colors">
+            Use Official View
+          </button>
+
+          <button onclick="closeCertificateModal()" aria-label="Close certificate viewer" class="ml-1 rounded-lg p-1.5 text-muted hover:bg-paper hover:text-ink">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Certificate Viewport -->
+      <div class="flex-1 overflow-y-auto bg-stone-200/70 p-4 sm:p-8 flex items-center justify-center">
+        <!-- Uploaded custom file preview (hidden by default unless user uploads) -->
+        <div id="cert-uploaded-preview" class="hidden w-full max-w-3xl overflow-hidden rounded-xl border border-borderWarm bg-white shadow-lg"></div>
+
+        <!-- Replica 1: Social Media Management Course (The Social Armi) -->
+        <div id="cert-render-smm" class="hidden w-full max-w-3xl overflow-hidden rounded-xl border border-stone-300 bg-white shadow-xl aspect-[1.414/1] relative select-none">
+          <!-- Top-left black geometric block -->
+          <div class="absolute top-0 left-0 h-[37%] w-[78%] bg-[#0B0B0C]" style="clip-path: polygon(0 0, 100% 0, 91% 100%, 0 100%);"></div>
+          <!-- Magenta & deep purple diagonal accents -->
+          <div class="absolute top-0 left-[64%] h-[35%] w-7 bg-[#C82A9B] -skew-x-12 rounded-b-full"></div>
+          <div class="absolute top-0 left-[68.5%] h-[29%] w-7 bg-[#6E0D57] -skew-x-12 rounded-b-full"></div>
+          <!-- Left-side black & magenta ribbon -->
+          <div class="absolute top-[36%] left-0 h-[30%] w-[15%] bg-[#0B0B0C]" style="clip-path: polygon(0 0, 100% 0, 72% 100%, 0 100%);"></div>
+          <div class="absolute top-[36%] left-[12.5%] h-[30%] w-3.5 bg-[#C82A9B] -skew-x-12"></div>
+          <div class="absolute top-[49%] left-[13%] h-[11%] w-[14%] bg-[#6E0D57]" style="clip-path: polygon(0 0, 100% 0, 82% 100%, 0 100%);"></div>
+          <!-- Bottom-right purple corner triangle -->
+          <div class="absolute bottom-0 right-0 h-[30%] w-[12%] bg-[#6E0D57]" style="clip-path: polygon(100% 0, 0 100%, 100% 100%);"></div>
+
+          <!-- Certificate Content Layer -->
+          <div class="relative z-10 flex h-full flex-col justify-between p-6 sm:p-10">
+            <!-- Header Row -->
+            <div class="flex items-start justify-between">
+              <div class="pt-1 sm:pt-2 text-white">
+                <h4 class="font-display text-2xl sm:text-4xl md:text-[2.6rem] font-extrabold tracking-tight leading-none">
+                  CERTIFICATE
+                </h4>
+                <p class="mt-1.5 sm:mt-2 text-[10px] sm:text-sm font-bold tracking-[0.38em] text-stone-100">
+                  OF COMPLETION
+                </p>
+              </div>
+
+              <!-- The Social Armi Brand Mark -->
+              <div class="flex flex-col items-center pt-1">
+                <div class="relative h-10 w-12 sm:h-12 sm:w-14">
+                  <div class="absolute top-0 left-1 h-8 w-9 sm:h-9 sm:w-11 -skew-x-12 rounded-sm bg-[#E028A8]/90"></div>
+                  <div class="absolute top-1.5 left-2.5 h-8 w-9 sm:h-9 sm:w-11 -skew-x-12 rounded-sm bg-[#720958]/90"></div>
+                </div>
+                <span class="mt-1 border-t border-stone-400 pt-0.5 text-[7px] sm:text-[9px] font-extrabold tracking-widest text-ink">
+                  THE SOCIAL ARMI
+                </span>
+              </div>
+            </div>
+
+            <!-- Recipient & Course Body -->
+            <div class="ml-[22%] sm:ml-[28%] pr-4 my-auto pt-4">
+              <p class="text-xs sm:text-sm font-medium text-stone-700">This Certificate is Presented to :</p>
+              <p class="mt-2 sm:mt-3 font-serif text-lg sm:text-2xl md:text-[1.7rem] font-bold tracking-wide text-ink">
+                NORUEL A. BASA
+              </p>
+              <p class="mt-3 sm:mt-4 text-[11px] sm:text-sm leading-relaxed text-stone-800">
+                For completing the <strong>Social Media Management Course</strong> which includes Social Media Growth Strategy, Content Creation, Graphic Design and Hashtag Research with a total of 8-hours.
+              </p>
+              <p class="mt-3 sm:mt-4 text-[11px] sm:text-sm font-medium text-stone-800">
+                Given this 26th of November 2026.
+              </p>
+            </div>
+
+            <!-- Instructor Signature Footer -->
+            <div class="flex items-end justify-between">
+              <div class="w-44 sm:w-56 text-center">
+                <svg class="mx-auto h-8 sm:h-10 w-28 text-ink" viewBox="0 0 160 55" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M22 42 C35 12, 58 8, 52 38 C48 50, 28 32, 65 25 C85 21, 98 12, 88 38 C83 49, 108 22, 138 28" stroke-linecap="round"/>
+                </svg>
+                <div class="border-t border-stone-700 pt-1">
+                  <p class="text-[9px] sm:text-[11px] font-extrabold tracking-wide text-ink">ARMI ANTONIETTE VALENTIN</p>
+                  <p class="text-[7px] sm:text-[9px] font-medium text-stone-600">COURSE INSTRUCTOR | TSA FOUNDER</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Replica 2: Ultimate Virtual Assistant Course (Kurso.ph) -->
+        <div id="cert-render-va" class="hidden w-full max-w-3xl overflow-hidden rounded-xl border-2 border-[#1E3A5F]/20 bg-[#FCFBF7] shadow-xl aspect-[1.414/1] relative select-none">
+          <!-- Subtle classical inner frame -->
+          <div class="absolute inset-3 sm:inset-5 rounded-lg border border-[#C5A059]/60 pointer-events-none"></div>
+          <div class="absolute inset-4 sm:inset-6 rounded-md border border-[#1E3A5F]/15 pointer-events-none"></div>
+
+          <div class="relative z-10 flex h-full flex-col items-center justify-between px-6 py-7 sm:px-14 sm:py-10 text-center">
+            <!-- Header -->
+            <div>
+              <div class="inline-flex items-center gap-2 rounded-full bg-[#1E3A5F] px-3.5 py-1 text-[10px] sm:text-xs font-extrabold tracking-[0.22em] text-white">
+                KURSO PH
+              </div>
+              <h4 class="mt-3 sm:mt-4 font-display text-2xl sm:text-4xl font-extrabold tracking-[0.14em] text-[#1E3A5F]">
+                CERTIFICATE
+              </h4>
+              <p class="mt-0.5 text-[10px] sm:text-xs font-bold tracking-[0.32em] text-[#9A7B3E]">
+                OF COMPLETION
+              </p>
+            </div>
+
+            <!-- Recipient & Course Details -->
+            <div class="max-w-xl">
+              <p class="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-stone-500">
+                THIS CERTIFICATE IS PROUDLY PRESENTED TO
+              </p>
+              <p class="mt-2 sm:mt-3 font-serif text-2xl sm:text-4xl font-bold text-[#141413] border-b-2 border-[#C5A059]/50 pb-2 px-6 inline-block">
+                Noruel Basa
+              </p>
+              <p class="mt-3 sm:mt-4 text-xs sm:text-sm leading-relaxed text-stone-700">
+                for successfully completing the <strong class="text-ink">Ultimate VA Course</strong> under <strong class="text-[#1E3A5F]">Kurso.ph</strong>, the online learning platform for Filipino learners, on <strong class="text-ink">Fri Dec 04 2026</strong>.
+              </p>
+              <div class="mt-3 inline-flex items-center gap-2 rounded-md border border-stone-300 bg-white px-3 py-1 text-[10px] sm:text-xs font-mono font-semibold text-stone-700">
+                <span>CERTIFICATE ID</span>
+                <span class="text-stone-300">|</span>
+                <span class="text-[#1E3A5F]">KP-10954955424056</span>
+              </div>
+            </div>
+
+            <!-- Signature & Verified Seal Footer -->
+            <div class="flex w-full items-end justify-between pt-2 px-2 sm:px-6">
+              <div class="text-left">
+                <span class="font-display text-xs sm:text-sm font-extrabold tracking-wider text-[#1E3A5F]">KURSO.PH</span>
+                <p class="text-[9px] sm:text-[10px] text-stone-500">Official Digital Credential</p>
+              </div>
+
+              <!-- Verified Seal -->
+              <div class="flex flex-col items-center">
+                <div class="flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full border-2 border-[#C5A059] bg-[#1E3A5F] text-white shadow-md">
+                  <div class="text-center leading-tight">
+                    <svg class="mx-auto h-4 w-4 text-[#F3D078]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                    <span class="block text-[7px] sm:text-[8px] font-extrabold tracking-widest text-[#F3D078]">VERIFIED</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Founder Signature -->
+              <div class="w-40 sm:w-48 text-center">
+                <svg class="mx-auto h-7 sm:h-9 w-28 text-[#1E3A5F]" viewBox="0 0 160 50" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <path d="M18 36 C32 10, 48 12, 42 35 C55 22, 72 18, 76 33 C88 20, 112 16, 138 26" stroke-linecap="round"/>
+                </svg>
+                <div class="border-t border-stone-600 pt-1">
+                  <p class="text-[10px] sm:text-xs font-bold text-ink">Coach Rene Paolo</p>
+                  <p class="text-[8px] sm:text-[9px] font-semibold tracking-wider text-stone-500">FOUNDER, KURSO.PH</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Verification Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 border-t border-borderWarm bg-cream px-5 py-3 text-xs text-muted">
+        <span id="cert-footer-meta">Verified completion credential for Noruel A. Basa</span>
+        <span class="text-[11px]">Tip: You can attach your original JPG/PDF file anytime via "Attach File".</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DEFAULT_HUB_URL = 'https://basanoruelporfolio.my.canva.site/creative-portfolio-nab';
+    const STORAGE_KEY = 'nab_smm_custom_links_v3';
+
+    // All 16 Social Media Artifacts with exact direct URLs wired in
+    const ARTIFACTS = [
+      {
+        id: 'reels-showcase',
+        title: "Dumbo's Pet Hub & Services — Reels Growth Showcase",
+        category: 'video',
+        categoryLabel: 'Video & Reels',
+        platform: 'Canva / Facebook Reels',
+        niche: 'Local Retail & Pet Care',
+        defaultUrl: 'https://basanoruelporfolio.my.canva.site/dumbos-pet-hub-and-services',
+        goal: 'Grow Facebook page engagement, attract local followers, and drive store inquiries using relatable short-form Reels.',
+        execution: 'Filmed on-site pet & product clips, edited punchy 3-second hooks, captions, and rhythmic transitions in CapCut Pro, and scheduled consistent weekly posts.',
+        outcome: 'Boosted Facebook page engagement and follower growth while turning viewers into active page commenters and walk-in customers.',
+        tools: 'CapCut Pro, Canva, Meta Business Suite'
+      },
+      {
+        id: 'social-media-creative-portfolio',
+        title: 'Social Media Creative Portfolio (Master Showcase)',
+        category: 'video',
+        categoryLabel: 'Creative Portfolio',
+        platform: 'Canva Live Portfolio',
+        niche: 'Full Social Media Showcase',
+        defaultUrl: 'https://basanoruelporfolio.my.canva.site/creative-portfolio-nab',
+        goal: 'Present an all-in-one visual creative showcase highlighting social media campaigns, short-form reels, and brand storytelling.',
+        execution: 'Curated top-performing social creatives, layout explorations, and campaign highlights into an interactive presentation.',
+        outcome: 'Gives founders and hiring managers an immediate, cohesive overview of cross-platform visual direction.',
+        tools: 'Canva, CapCut Pro, Adobe Photoshop'
+      },
+      {
+        id: 'graphic-design-portfolio',
+        title: 'Graphic Design & Digital Creatives Portfolio',
+        category: 'video',
+        categoryLabel: 'Graphic Design',
+        platform: 'Adobe Photoshop & Canva',
+        niche: 'Promotional & Brand Graphics',
+        defaultUrl: 'https://basanoruelporfolio.my.canva.site/graphics-design',
+        goal: 'Deliver thumb-stopping static visuals, promotional banners, and social campaign assets with clean typography and hierarchy.',
+        execution: 'Designed composite graphics, product highlights, and cohesive visual announcements using Adobe Photoshop and Canva.',
+        outcome: 'Elevated visual authority and brand consistency across organic feeds and paid social placements.',
+        tools: 'Adobe Photoshop, Canva'
+      },
+      {
+        id: 'video-reels-portfolio',
+        title: 'Video Editing & Short-Form Reels Portfolio',
+        category: 'video',
+        categoryLabel: 'Video & Reels',
+        platform: 'Reels / TikTok / Shorts',
+        niche: 'Multi-Industry Short-Form',
+        defaultUrl: 'https://basanoruelporfolio.my.canva.site/reels-samples',
+        goal: 'Demonstrate high-retention editing styles across pacing, kinetic subtitles, sound design, and visual hooks.',
+        execution: 'Produced vertical edits tailored for mobile watch time—combining clean cuts, b-roll layering, and clear end-screen CTAs.',
+        outcome: 'Ready-to-deploy editing styles adaptable to personal brands, e-commerce products, and service businesses.',
+        tools: 'CapCut Pro, Post-Production Audio & Color'
+      },
+      {
+        id: 'verdant-calendar',
+        title: 'Verdant & Co. — Monthly Content Calendar',
+        category: 'calendars',
+        categoryLabel: 'Content Calendar',
+        platform: 'Google Sheets',
+        niche: 'Botanical & Wellness Brand',
+        defaultUrl: 'https://docs.google.com/spreadsheets/d/1BDxKaAT6ZXuIpnNWw6SBR2X13Dfcla-iA8xO6K684jg/edit?usp=sharing',
+        goal: 'Structure a balanced monthly publishing roadmap mixing educational tips, product storytelling, and community prompts.',
+        execution: 'Mapped 30 days of scheduled posts with content pillars, hook variations, full captions, hashtag sets, visual briefs, and approval statuses.',
+        outcome: 'Eliminated last-minute content bottlenecks and gave stakeholders clear visibility into campaign themes.',
+        tools: 'Google Sheets, Content Pillar Framework'
+      },
+      {
+        id: 'kinetic-calendar',
+        title: 'Kinetic Pulse — Monthly Content Calendar',
+        category: 'calendars',
+        categoryLabel: 'Content Calendar',
+        platform: 'Google Sheets',
+        niche: 'Fitness & Active Lifestyle',
+        defaultUrl: 'https://docs.google.com/spreadsheets/d/1KqHqwFvLjyuKp-nFR9v5eFPuJsf_0ctTjhmsRU99Xrw/edit?usp=sharing',
+        goal: 'Maintain high-energy weekly momentum with workout value posts, transformation hooks, and conversion CTAs.',
+        execution: 'Built a multi-format calendar coordinating Reels, educational carousels, and engagement stories across Instagram and TikTok.',
+        outcome: 'Consistent publishing cadence engineered to nurture followers from casual views to coaching/membership inquiries.',
+        tools: 'Google Sheets, Multi-Channel Scheduling'
+      },
+      {
+        id: 'pawsome-calendar',
+        title: 'Pawsome Trails — Monthly Content Calendar',
+        category: 'calendars',
+        categoryLabel: 'Content Calendar',
+        platform: 'Google Sheets',
+        niche: 'Pet Lifestyle & Outdoor Gear',
+        defaultUrl: 'https://docs.google.com/spreadsheets/d/1GJMG7VnwfMlfnM8fabArmsgp0iTMVBP48Ig9ga84dCo/edit?usp=sharing',
+        goal: 'Align seasonal pet-care education and product features into an easy-to-follow editorial schedule.',
+        execution: 'Created structured copywriting columns, visual direction notes, CTA tracking, and post-status workflows.',
+        outcome: 'Turned scattered ideas into a repeatable monthly content engine ready for batch production.',
+        tools: 'Google Sheets, Copywriting & Hook Matrix'
+      },
+      {
+        id: 'ember-brand-kit',
+        title: 'Ember & Crumb — Brand Identity Kit',
+        category: 'brand-kits',
+        categoryLabel: 'Brand Kit',
+        platform: 'Canva Brand Templates',
+        niche: 'Artisanal Bakery & Café',
+        defaultUrl: 'https://www.canva.com/brand/brand-templates/EAHb1zT9bG4',
+        goal: 'Establish a warm, recognizable visual identity across Instagram feeds, stories, and promotional menus.',
+        execution: 'Defined primary/secondary color codes, serif & sans-serif font pairings, logo lockups, and modular post templates in Canva.',
+        outcome: 'Enabled rapid daily content creation without sacrificing aesthetic warmth or brand cohesion.',
+        tools: 'Canva Brand Kit, Visual Identity Design'
+      },
+      {
+        id: 'kinetic-brand-kit',
+        title: 'Kinetic Pulse — Brand Identity Kit',
+        category: 'brand-kits',
+        categoryLabel: 'Brand Kit',
+        platform: 'Canva Brand Templates',
+        niche: 'Fitness & Performance',
+        defaultUrl: 'https://www.canva.com/brand/brand-templates/EAHb1r8MDOw',
+        goal: 'Create a bold, high-contrast visual language that commands attention in fast-scrolling fitness feeds.',
+        execution: 'Built dynamic typography rules, energetic accent palettes, and reusable graphic frames for tips, quotes, and promos.',
+        outcome: 'Instant visual recognition across every carousel cover and Reel thumbnail.',
+        tools: 'Canva Brand Kit, Typography Systems'
+      },
+      {
+        id: 'verdant-brand-kit',
+        title: 'Verdant & Co. — Brand Identity Kit',
+        category: 'brand-kits',
+        categoryLabel: 'Brand Kit',
+        platform: 'Canva Brand Templates',
+        niche: 'Eco-Wellness & Skincare',
+        defaultUrl: 'https://www.canva.com/brand/brand-templates/EAHb1Q08uL4',
+        goal: 'Translate clean, organic brand values into a calm, editorial social media grid.',
+        execution: 'Curated earthy color tokens, clean editorial layouts, and minimalist framing templates for product education.',
+        outcome: 'Elevated perceived brand trust and aesthetic harmony across social touchpoints.',
+        tools: 'Canva Brand Kit, Editorial Grid Design'
+      },
+      {
+        id: 'pawsome-brand-kit',
+        title: 'Pawsome Trails — Brand Identity Kit',
+        category: 'brand-kits',
+        categoryLabel: 'Brand Kit',
+        platform: 'Canva Brand Templates',
+        niche: 'Pet Accessories & Adventure',
+        defaultUrl: 'https://www.canva.com/brand/brand-templates/EAHb2gxt0KI',
+        goal: 'Blend playful community warmth with clean product merchandising guidelines.',
+        execution: 'Designed approachable badge elements, color palettes, and social templates built for pet owner engagement.',
+        outcome: 'Streamlined visual storytelling across product launches and community spotlights.',
+        tools: 'Canva Brand Kit, Social Templates'
+      },
+      {
+        id: 'ember-carousels',
+        title: 'Ember & Crumb — Carousel Creative Deck',
+        category: 'carousels',
+        categoryLabel: 'Carousel Deck',
+        platform: 'Canva Live Presentation',
+        niche: 'Artisanal Food & Hospitality',
+        defaultUrl: 'https://basanoruelporfolio.my.canva.site/ember-crumb-carousel-post',
+        goal: 'Drive saves, shares, and local cravings through multi-slide storytelling and behind-the-scenes craft.',
+        execution: 'Designed seamless swipe-through slides with curiosity-driven cover hooks and clear visit/order CTAs.',
+        outcome: 'Higher dwell time and stronger audience interaction compared to single-image posts.',
+        tools: 'Canva, Carousel Narrative Structure'
+      },
+      {
+        id: 'kinetic-carousels',
+        title: 'Kinetic Pulse — Carousel Creative Deck',
+        category: 'carousels',
+        categoryLabel: 'Carousel Deck',
+        platform: 'Canva Live Presentation',
+        niche: 'Fitness & Habit Coaching',
+        defaultUrl: 'https://basanoruelporfolio.my.canva.site/kinetic-pulse-carousel-post',
+        goal: 'Package actionable fitness frameworks into save-worthy micro-guides that position the brand as an authority.',
+        execution: 'Structured scannable slide hierarchies, bold visual callouts, and final-slide lead magnets.',
+        outcome: 'Engineered to maximize profile visits and bookmark saves from target followers.',
+        tools: 'Canva, Educational Copywriting'
+      },
+      {
+        id: 'verdant-carousels',
+        title: 'Verdant & Co. — Carousel Creative Deck',
+        category: 'carousels',
+        categoryLabel: 'Carousel Deck',
+        platform: 'Canva Live Presentation',
+        niche: 'Wellness & Clean Living',
+        defaultUrl: 'https://basanoruelporfolio.my.canva.site/verdant-co-carousel-post',
+        goal: 'Educate customers on ingredient benefits and daily routines without sounding overly salesy.',
+        execution: 'Crafted clean editorial slides balancing educational value with soft product integration.',
+        outcome: 'Built buyer confidence and consistent engagement across educational content pillars.',
+        tools: 'Canva, Value-First Storytelling'
+      },
+      {
+        id: 'pawsome-carousels',
+        title: 'Pawsome Trails — Carousel Creative Deck',
+        category: 'carousels',
+        categoryLabel: 'Carousel Deck',
+        platform: 'Canva Live Presentation',
+        niche: 'Pet Care & Outdoor Lifestyle',
+        defaultUrl: 'https://basanoruelporfolio.my.canva.site/pawsome-trails-carousel-post',
+        goal: 'Share practical pet-owner checklists and gear guides that encourage tagging and sharing.',
+        execution: 'Designed illustrated/photo-led multi-slide tips with clear visual pacing and community prompts.',
+        outcome: 'Sparked organic comment conversations and shareable value for pet parents.',
+        tools: 'Canva, Community Engagement Design'
+      },
+      {
+        id: 'trello-workflow-hub',
+        title: 'Client Operations & Content Production Hub',
+        category: 'workflow',
+        categoryLabel: 'Workflow & Ops',
+        platform: 'Trello Live Board',
+        niche: 'Agency & Multi-Client Management',
+        defaultUrl: 'https://trello.com/b/IrJIZ46p',
+        goal: 'Keep ideation, scripting, design, client review, and scheduling organized with zero dropped tasks.',
+        execution: 'Built a stage-gated Kanban pipeline (Backlog → In Production → Client Review → Approved → Scheduled) with checklists and due dates.',
+        outcome: 'Transparent project tracking that reassures founders and teams that every deliverable stays on deadline.',
+        tools: 'Trello, SOP Checklists, Client Review Pipeline'
+      }
+    ];
+
+    // Extra modal breakdown definitions for the 3 "Start Here" cards
+    const FEATURED_MODALS = {
+      'brand-carousel-system': {
+        badge: 'Start Here · 02 · Brand Kits & Carousels',
+        title: 'Multi-Niche Brand Kits & Swipeable Carousel Systems',
+        subtitle: 'Ember & Crumb · Kinetic Pulse · Verdant & Co. · Pawsome Trails',
+        goal: 'Give brands a cohesive visual identity and high-retention carousel templates that earn saves, shares, and trust.',
+        execution: 'Built complete Canva Brand Kits (color systems, typography hierarchy, logo rules) alongside multi-slide carousel decks crafted with strong cover hooks and scannable slide flow.',
+        outcome: 'Cuts design turnaround time while keeping feeds visually unified and conversion-ready.',
+        tools: 'Canva, Adobe Photoshop, Carousel Copywriting',
+        linkKey: 'ember-brand-kit'
+      },
+      'calendar-workflow': {
+        badge: 'Start Here · 03 · Content Calendars & Ops',
+        title: 'Monthly Content Calendars & Trello Production Hub',
+        subtitle: 'Google Sheets Editorial Systems + Trello Approval Pipeline',
+        goal: 'Eliminate random posting and give clients full clarity on upcoming hooks, visuals, captions, and campaign goals.',
+        execution: 'Created structured Google Sheets calendars paired with a Trello production board tracking every post from brief to approval and scheduling.',
+        outcome: 'Reliable, on-time publishing with effortless client sign-offs.',
+        tools: 'Google Sheets, Trello, Meta Business Suite',
+        linkKey: 'verdant-calendar'
+      }
+    };
+
+    function getCustomLinks() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function getArtifactUrl(id) {
+      const custom = getCustomLinks();
+      if (custom[id] && custom[id].trim()) {
+        return custom[id].trim();
+      }
+      const found = ARTIFACTS.find(a => a.id === id);
+      return (found && found.defaultUrl) ? found.defaultUrl : DEFAULT_HUB_URL;
+    }
+
+    function renderArtifacts(filter = 'all') {
+      const grid = document.getElementById('artifacts-grid');
+      const filtered = filter === 'all'
+        ? ARTIFACTS
+        : ARTIFACTS.filter(item => item.category === filter);
+
+      grid.innerHTML = filtered.map(item => {
+        const url = getArtifactUrl(item.id);
+        return `
+          <article class="card-lift flex flex-col justify-between rounded-2xl border border-borderWarm bg-cream p-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-md bg-paper border border-borderWarm px-2.5 py-1 text-[11px] font-bold text-accent">
+                  ${item.categoryLabel}
+                </span>
+                <span class="text-[11px] font-medium text-muted">${item.platform}</span>
+              </div>
+
+              <h3 class="mt-3.5 font-display text-base font-bold text-ink leading-snug">
+                ${item.title}
+              </h3>
+              <p class="mt-1 text-xs font-medium text-muted">${item.niche}</p>
+
+              <p class="mt-3 text-xs leading-relaxed text-muted line-clamp-3">
+                <strong class="text-ink">Goal:</strong> ${item.goal}
+              </p>
+            </div>
+
+            <div class="mt-5 flex items-center gap-2 border-t border-borderWarm pt-3.5">
+              <button onclick="openCaseModal('${item.id}')" class="flex-1 rounded-xl bg-paper border border-borderWarm px-3 py-2 text-xs font-semibold text-ink hover:border-ink transition-colors">
+                Case Summary
+              </button>
+              <a href="${url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-xl bg-ink px-3.5 py-2 text-xs font-semibold text-white hover:bg-accent transition-colors">
+                View ↗
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      // Sync top "Start Here" direct links too
+      document.querySelectorAll('[data-artifact-link]').forEach(el => {
+        const key = el.getAttribute('data-artifact-link');
+        el.setAttribute('href', getArtifactUrl(key));
+      });
+    }
+
+    // Filter Tab Logic
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-ink', 'text-white');
+          b.classList.add('bg-cream', 'text-muted', 'border', 'border-borderWarm');
+        });
+        btn.classList.remove('bg-cream', 'text-muted', 'border', 'border-borderWarm');
+        btn.classList.add('bg-ink', 'text-white');
+        renderArtifacts(btn.getAttribute('data-filter'));
+      });
+    });
+
+    // Case Breakdown Modal
+    function openCaseModal(id) {
+      const modal = document.getElementById('case-modal');
+      const featured = FEATURED_MODALS[id];
+      const artifact = ARTIFACTS.find(a => a.id === id);
+
+      if (featured) {
+        document.getElementById('modal-badge').textContent = featured.badge;
+        document.getElementById('modal-title').textContent = featured.title;
+        document.getElementById('modal-subtitle').textContent = featured.subtitle;
+        document.getElementById('modal-goal').textContent = featured.goal;
+        document.getElementById('modal-execution').textContent = featured.execution;
+        document.getElementById('modal-outcome').textContent = featured.outcome;
+        document.getElementById('modal-tools').textContent = featured.tools;
+      } else if (artifact) {
+        document.getElementById('modal-badge').textContent = `${artifact.categoryLabel} · ${artifact.platform}`;
+        document.getElementById('modal-title').textContent = artifact.title;
+        document.getElementById('modal-subtitle').textContent = artifact.niche;
+        document.getElementById('modal-goal').textContent = artifact.goal;
+        document.getElementById('modal-execution').textContent = artifact.execution;
+        document.getElementById('modal-outcome').textContent = artifact.outcome;
+        document.getElementById('modal-tools').textContent = artifact.tools;
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCaseModal() {
+      const modal = document.getElementById('case-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Link Customizer Modal
+    function openLinkManager() {
+      const container = document.getElementById('link-inputs-container');
+      const custom = getCustomLinks();
+
+      container.innerHTML = ARTIFACTS.map(item => `
+        <div class="rounded-xl border border-borderWarm bg-cream p-3">
+          <label class="block text-xs font-bold text-ink">${item.title}</label>
+          <span class="block text-[11px] text-muted mb-1.5">${item.platform}</span>
+          <input
+            type="url"
+            data-link-id="${item.id}"
+            value="${custom[item.id] || item.defaultUrl || ''}"
+            placeholder="${item.defaultUrl || DEFAULT_HUB_URL}"
+            class="w-full rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs text-ink focus:border-accent focus:outline-none"
+          />
+        </div>
+      `).join('');
+
+      const modal = document.getElementById('link-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeLinkManager() {
+      const modal = document.getElementById('link-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function saveCustomLinks() {
+      const updated = {};
+      document.querySelectorAll('[data-link-id]').forEach(input => {
+        const val = input.value.trim();
+        if (val) {
+          updated[input.getAttribute('data-link-id')] = val;
+        }
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+      closeLinkManager();
+      const activeBtn = document.querySelector('.filter-btn.bg-ink');
+      renderArtifacts(activeBtn ? activeBtn.getAttribute('data-filter') : 'all');
+      showToast('Direct portfolio links updated!');
+    }
+
+    function resetCustomLinks() {
+      localStorage.removeItem(STORAGE_KEY);
+      closeLinkManager();
+      const activeBtn = document.querySelector('.filter-btn.bg-ink');
+      renderArtifacts(activeBtn ? activeBtn.getAttribute('data-filter') : 'all');
+      showToast('Reset to default portfolio hub links.');
+    }
+
+    // Copy Email Helper (uses execCommand fallback for iframe compatibility)
+    function copyEmail() {
+      const email = 'noruelbasa13@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast('Copied noruelbasa13@gmail.com');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+
+    // Close modals on backdrop click or Escape
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeCaseModal();
+        closeLinkManager();
+        closeCertificateModal();
+      }
+    });
+
+    document.getElementById('case-modal').addEventListener('click', e => {
+      if (e.target.id === 'case-modal') closeCaseModal();
+    });
+    document.getElementById('link-modal').addEventListener('click', e => {
+      if (e.target.id === 'link-modal') closeLinkManager();
+    });
+    document.getElementById('cert-modal').addEventListener('click', e => {
+      if (e.target.id === 'cert-modal') closeCertificateModal();
+    });
+
+    // Certificate Lightbox Logic
+    let activeCertType = 'smm';
+    const uploadedCertificates = {}; // In-memory storage for attached JPG/PNG/PDF files
+
+    function openCertificateModal(type) {
+      activeCertType = type;
+      const modal = document.getElementById('cert-modal');
+      const smmRender = document.getElementById('cert-render-smm');
+      const vaRender = document.getElementById('cert-render-va');
+      const uploadedPreview = document.getElementById('cert-uploaded-preview');
+      const clearBtn = document.getElementById('cert-clear-upload-btn');
+      const tabSmm = document.getElementById('tab-cert-smm');
+      const tabVa = document.getElementById('tab-cert-va');
+      const header = document.getElementById('cert-modal-header');
+      const footerMeta = document.getElementById('cert-footer-meta');
+
+      // Style active tab
+      if (type === 'smm') {
+        tabSmm.className = 'rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-white transition-colors';
+        tabVa.className = 'rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs font-semibold text-muted hover:text-ink transition-colors';
+        header.textContent = 'Social Media Management Course — The Social Armi';
+        footerMeta.textContent = 'Issued Nov 26, 2026 · Signed by Armi Antoniette Valentin (Course Instructor | TSA Founder)';
+      } else {
+        tabVa.className = 'rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-white transition-colors';
+        tabSmm.className = 'rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs font-semibold text-muted hover:text-ink transition-colors';
+        header.textContent = 'Ultimate Virtual Assistant Course — Kurso.ph';
+        footerMeta.textContent = 'Certificate ID: KP-10954955424056 · Issued Dec 04, 2026 · Signed by Coach Rene Paolo';
+      }
+
+      // Check if user attached a custom file for this certificate
+      const customFile = uploadedCertificates[type];
+      if (customFile) {
+        smmRender.classList.add('hidden');
+        vaRender.classList.add('hidden');
+        uploadedPreview.classList.remove('hidden');
+        clearBtn.classList.remove('hidden');
+
+        if (customFile.isPdf) {
+          uploadedPreview.innerHTML = `<iframe src="${customFile.url}" title="Uploaded Certificate PDF" class="h-[68vh] w-full border-0"></iframe>`;
+        } else {
+          uploadedPreview.innerHTML = `<img src="${customFile.url}" alt="Uploaded Certificate" class="h-auto w-full object-contain" />`;
+        }
+      } else {
+        uploadedPreview.classList.add('hidden');
+        clearBtn.classList.add('hidden');
+        if (type === 'smm') {
+          smmRender.classList.remove('hidden');
+          vaRender.classList.add('hidden');
+        } else {
+          vaRender.classList.remove('hidden');
+          smmRender.classList.add('hidden');
+        }
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCertificateModal() {
+      const modal = document.getElementById('cert-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function handleCertificateUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const objectUrl = URL.createObjectURL(file);
+      uploadedCertificates[activeCertType] = {
+        url: objectUrl,
+        isPdf: file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf')
+      };
+      event.target.value = '';
+      openCertificateModal(activeCertType);
+      showToast(`Attached ${file.name}`);
+    }
+
+    function clearUploadedCertificate() {
+      if (uploadedCertificates[activeCertType]) {
+        URL.revokeObjectURL(uploadedCertificates[activeCertType].url);
+        delete uploadedCertificates[activeCertType];
+      }
+      openCertificateModal(activeCertType);
+      showToast('Switched back to official certificate view.');
+    }
+
+    // Initialize
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderArtifacts('all');
+  </script>
+</body>
+</html>

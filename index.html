@@ -52,6 +52,23 @@
       box-shadow: 0 14px 30px -10px rgba(20, 20, 19, 0.08);
       border-color: #CFC9BE;
     }
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #resume-printable-sheet, #resume-printable-sheet * {
+        visibility: visible;
+      }
+      #resume-printable-sheet {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+      }
+    }
   </style>
 </head>
 <body class="font-sans selection:bg-accentSoft selection:text-accent">
@@ -77,12 +94,16 @@
 
       <nav class="hidden items-center gap-7 text-sm font-medium text-muted md:flex">
         <a href="#start-here" class="text-ink font-semibold hover:text-accent transition-colors">Start Here</a>
-        <a href="#work-library" class="hover:text-ink transition-colors">Work Samples (15)</a>
+        <a href="#work-library" class="hover:text-ink transition-colors">Work Samples (17)</a>
         <a href="#experience" class="hover:text-ink transition-colors">Experience</a>
-        <a href="#toolkit" class="hover:text-ink transition-colors">Toolkit & Credentials</a>
+        <a href="#toolkit" class="hover:text-ink transition-colors">Toolkit &amp; Credentials</a>
       </nav>
 
       <div class="flex items-center gap-2">
+        <button onclick="openResumeModal()" class="inline-flex items-center gap-1.5 rounded-xl border border-borderWarm bg-paper px-3.5 py-2 text-xs font-semibold text-ink hover:border-accent hover:text-accent transition-colors">
+          <svg class="h-3.5 w-3.5 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          Resume
+        </button>
         <button onclick="copyEmail()" class="hidden sm:inline-flex items-center gap-1.5 rounded-xl border border-borderWarm bg-paper px-3.5 py-2 text-xs font-semibold text-ink hover:bg-stone-100 transition-colors">
           <svg class="h-3.5 w-3.5 text-muted" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
           Copy Email
@@ -102,7 +123,7 @@
           <div class="lg:col-span-8">
             <div class="mb-5 inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-200 bg-accentSoft px-3.5 py-1.5 text-xs font-semibold text-accent">
               <span class="h-2 w-2 rounded-full bg-accent animate-pulse"></span>
-              Available for Freelance, Retainer & Full-Time Social Media Roles
+              Available for Freelance, Retainer &amp; Full-Time Social Media Roles
             </div>
 
             <h1 class="font-display text-3xl font-extrabold tracking-tight text-ink sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
@@ -119,6 +140,11 @@
                 Start Here: 3 Featured Proof Pieces
                 <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
               </a>
+
+              <button onclick="openResumeModal()" class="inline-flex items-center gap-2 rounded-xl border border-accent bg-accentSoft px-5 py-3.5 text-sm font-semibold text-accent hover:bg-accent hover:text-white transition-colors">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                View Resume
+              </button>
 
               <a href="mailto:noruelbasa13@gmail.com?subject=Social%20Media%20Manager%20Opportunity" class="inline-flex items-center gap-2 rounded-xl border border-borderWarm bg-paper px-5 py-3.5 text-sm font-semibold text-ink hover:border-ink transition-colors">
                 Email Noruel
@@ -163,8 +189,8 @@
               </ul>
 
               <div class="mt-5 border-t border-borderWarm pt-4 flex items-center justify-between text-xs text-muted">
-                <span>15+ Live Portfolio Artifacts</span>
-                <span class="font-semibold text-accent">Certified SMM &amp; VA</span>
+                <span>17+ Live Portfolio Artifacts</span>
+                <button onclick="openResumeModal()" class="font-semibold text-accent hover:underline">View Full Resume →</button>
               </div>
             </div>
           </div>
@@ -184,7 +210,7 @@
               3 Core Proof Pieces
             </h2>
             <p class="mt-2 max-w-2xl text-sm text-muted sm:text-base">
-              Short on time? Review one flagship example from each core discipline—short-form video, visual brand systems, and content planning—structured by Goal, Execution, and Takeaway.
+              Short on time? Review one flagship example from each core discipline—short-form video, visual brand systems, and content planning &amp; analytics—structured by Goal, Execution, and Takeaway.
             </p>
           </div>
         </div>
@@ -303,53 +329,47 @@
             </div>
           </article>
 
-          <!-- Proof Piece 3: Content Calendar & Production Workflow -->
+          <!-- Proof Piece 3: Metro Mobility — Content Calendar & Analytics Dashboard -->
           <article class="card-lift flex flex-col justify-between rounded-2xl border border-borderWarm bg-paper p-6 sm:p-7">
             <div>
               <div class="flex items-center justify-between gap-2">
-                <span class="rounded-lg bg-accentSoft px-2.5 py-1 text-xs font-bold text-accent">03 · Content Calendar &amp; Ops</span>
-                <span class="text-xs font-medium text-muted">Google Sheets · Trello</span>
+                <span class="rounded-lg bg-accentSoft px-2.5 py-1 text-xs font-bold text-accent">03 · Calendar &amp; Analytics</span>
+                <span class="text-xs font-medium text-muted">Command Center · KPIs</span>
               </div>
 
               <h3 class="mt-4 font-display text-xl font-bold text-ink">
-                Monthly Content Calendars &amp; Trello Production Hub
+                Metro Mobility — Content Calendar &amp; Analytics Dashboard
               </h3>
-              <p class="mt-1 text-xs font-medium text-muted">3 Live Editorial Spreadsheets + 1 Live Trello Pipeline</p>
+              <p class="mt-1 text-xs font-medium text-muted">Daily Editorial Scheduling + Views, Engagement &amp; Follower Tracking</p>
 
               <div class="mt-5 space-y-3.5 border-t border-borderWarm pt-4 text-sm">
                 <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">Goal → Outcome</span>
-                  <p class="mt-0.5 text-xs text-muted leading-relaxed">
-                    Replaced posting guesswork with pillar-balanced Google Sheets calendars (hooks, captions, hashtags, CTAs) synced to a stage-gated Trello approval board.
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">Goal</span>
+                  <p class="mt-0.5 text-muted leading-relaxed">
+                    Unify daily social content planning with real-time performance tracking so campaigns stay consistent and audience growth is easy to measure.
                   </p>
                 </div>
-
-                <!-- Direct Quick-Launch Links for Calendars & Trello -->
-                <div class="rounded-xl bg-cream p-3.5 border border-borderWarm/80 space-y-2">
-                  <span class="block text-[10px] font-bold uppercase tracking-wider text-ink">Open Live Calendars &amp; Board Directly</span>
-                  <a href="https://docs.google.com/spreadsheets/d/1BDxKaAT6ZXuIpnNWw6SBR2X13Dfcla-iA8xO6K684jg/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-3 py-2 text-xs font-semibold text-ink hover:border-accent hover:text-accent transition-colors">
-                    <span>1. Verdant &amp; Co. Content Calendar (Sheets)</span>
-                    <span class="text-accent">Open ↗</span>
-                  </a>
-                  <a href="https://docs.google.com/spreadsheets/d/1KqHqwFvLjyuKp-nFR9v5eFPuJsf_0ctTjhmsRU99Xrw/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-3 py-2 text-xs font-semibold text-ink hover:border-accent hover:text-accent transition-colors">
-                    <span>2. Kinetic Pulse Content Calendar (Sheets)</span>
-                    <span class="text-accent">Open ↗</span>
-                  </a>
-                  <a href="https://docs.google.com/spreadsheets/d/1GJMG7VnwfMlfnM8fabArmsgp0iTMVBP48Ig9ga84dCo/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-borderWarm bg-paper px-3 py-2 text-xs font-semibold text-ink hover:border-accent hover:text-accent transition-colors">
-                    <span>3. Pawsome Trails Content Calendar (Sheets)</span>
-                    <span class="text-accent">Open ↗</span>
-                  </a>
-                  <a href="https://trello.com/b/IrJIZ46p" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-lg border border-accent/30 bg-accentSoft/60 px-3 py-2 text-xs font-bold text-accent hover:bg-accent hover:text-white transition-colors">
-                    <span>4. Client Ops &amp; Production Hub (Trello)</span>
-                    <span>Open ↗</span>
-                  </a>
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-ink">Execution</span>
+                  <p class="mt-0.5 text-muted leading-relaxed">
+                    Built an interactive command center combining a daily post calendar (topics, captions, CTAs, statuses) with a daily metrics encoder and growth charts.
+                  </p>
+                </div>
+                <div class="rounded-xl bg-cream p-3.5 border border-borderWarm/70">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-accent">Outcome &amp; Takeaway</span>
+                  <p class="mt-0.5 text-xs font-medium text-ink leading-relaxed">
+                    Connects publishing execution directly to views, engagement rate, and follower gains with instant CSV export for reporting.
+                  </p>
                 </div>
               </div>
             </div>
 
-            <div class="mt-5 flex items-center gap-2.5 pt-2">
-              <button onclick="openCaseModal('calendar-workflow')" class="w-full rounded-xl bg-ink px-4 py-2.5 text-xs font-semibold text-white hover:bg-accent transition-colors">
-                Inspect Workflow Breakdown
+            <div class="mt-6 flex items-center gap-2.5 pt-2">
+              <a href="https://norueeel.github.io/Metro-Mobility-Content-Calendar-Analytics-Dashboard/" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-ink px-4 py-2.5 text-xs font-semibold text-white hover:bg-accent transition-colors">
+                Open Live Dashboard ↗
+              </a>
+              <button onclick="openCaseModal('metro-mobility-calendar-analytics')" class="inline-flex items-center justify-center rounded-xl border border-borderWarm px-3.5 py-2.5 text-xs font-semibold text-ink hover:bg-cream transition-colors">
+                Notes
               </button>
             </div>
           </article>
@@ -357,17 +377,17 @@
       </div>
     </section>
 
-    <!-- Full Filterable Social Media Work Library (All 15 SMM Artifacts) -->
+    <!-- Full Filterable Social Media Work Library (All 17 SMM Artifacts) -->
     <section id="work-library" class="border-t border-borderWarm bg-paper py-16 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
             <span class="text-xs font-bold uppercase tracking-wider text-accent">Complete Social Media Archive</span>
             <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
-              Explore All 15 Social Media Work Samples
+              Explore All 17 Social Media Work Samples
             </h2>
             <p class="mt-2 max-w-2xl text-sm text-muted">
-              Filter by deliverable type to inspect specific content calendars, Canva brand kits, carousel decks, video/Reels portfolios, and production workflows.
+              Filter by deliverable type to inspect specific content calendars, analytics dashboards, Canva brand kits, carousel decks, video/Reels portfolios, and production workflows.
             </p>
           </div>
 
@@ -380,10 +400,10 @@
         <!-- Category Filter Tabs -->
         <div id="filter-bar" class="mt-8 flex flex-wrap gap-2">
           <button data-filter="all" class="filter-btn active rounded-xl bg-ink px-4 py-2 text-xs font-semibold text-white transition-colors">
-            All Samples (16)
+            All Samples (17)
           </button>
           <button data-filter="calendars" class="filter-btn rounded-xl border border-borderWarm bg-cream px-4 py-2 text-xs font-semibold text-muted hover:text-ink transition-colors">
-            Content Calendars (3)
+            Content Calendars &amp; Ops (5)
           </button>
           <button data-filter="brand-kits" class="filter-btn rounded-xl border border-borderWarm bg-cream px-4 py-2 text-xs font-semibold text-muted hover:text-ink transition-colors">
             Brand Kits (4)
@@ -393,9 +413,6 @@
           </button>
           <button data-filter="video" class="filter-btn rounded-xl border border-borderWarm bg-cream px-4 py-2 text-xs font-semibold text-muted hover:text-ink transition-colors">
             Video, Graphics &amp; Reels (4)
-          </button>
-          <button data-filter="workflow" class="filter-btn rounded-xl border border-borderWarm bg-cream px-4 py-2 text-xs font-semibold text-muted hover:text-ink transition-colors">
-            Workflow &amp; Ops (1)
           </button>
         </div>
 
@@ -409,14 +426,19 @@
     <!-- Relevant Social Media & Marketing Experience -->
     <section id="experience" class="border-t border-borderWarm bg-cream py-16 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl">
-          <span class="text-xs font-bold uppercase tracking-wider text-accent">Track Record</span>
-          <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
-            Social Media &amp; Content Experience
-          </h2>
-          <p class="mt-2 text-sm text-muted sm:text-base">
-            Focused experience spanning organic community growth, short-form video production, brand identity design, and conversion-focused social campaigns.
-          </p>
+        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div class="max-w-2xl">
+            <span class="text-xs font-bold uppercase tracking-wider text-accent">Track Record</span>
+            <h2 class="mt-2 font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+              Social Media &amp; Content Experience
+            </h2>
+            <p class="mt-2 text-sm text-muted sm:text-base">
+              Focused experience spanning organic community growth, short-form video production, brand identity design, and conversion-focused social campaigns.
+            </p>
+          </div>
+          <button onclick="openResumeModal()" class="self-start sm:self-auto inline-flex items-center gap-1.5 rounded-xl border border-borderWarm bg-paper px-4 py-2.5 text-xs font-semibold text-ink hover:border-accent hover:text-accent transition-colors">
+            Open Full Resume ↗
+          </button>
         </div>
 
         <div class="mt-10 space-y-5">
@@ -596,6 +618,9 @@
           <a href="mailto:noruelbasa13@gmail.com?subject=Social%20Media%20Management%20Inquiry" class="inline-flex items-center gap-2 rounded-xl bg-accent px-6 py-3.5 text-sm font-semibold text-white shadow-lg hover:bg-accentHover transition-colors">
             Email noruelbasa13@gmail.com
           </a>
+          <button onclick="openResumeModal()" class="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-5 py-3.5 text-sm font-semibold text-white hover:bg-white/20 transition-colors">
+            View Resume
+          </button>
           <button onclick="copyEmail()" class="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/5 px-5 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors">
             Copy Email Address
           </button>
@@ -610,9 +635,280 @@
   <footer class="border-t border-borderWarm bg-cream py-8 text-center text-xs text-muted">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
       <p>© <span id="year"></span> Noruel Alova Basa — Social Media Manager &amp; Short-Form Content Strategist.</p>
-      <p>Valladolid, Negros Occidental, Philippines · <button onclick="copyEmail()" class="underline hover:text-ink">noruelbasa13@gmail.com</button></p>
+      <p>
+        Valladolid, Negros Occidental, Philippines ·
+        <button onclick="openResumeModal()" class="underline hover:text-ink font-medium">View Resume</button> ·
+        <button onclick="copyEmail()" class="underline hover:text-ink">noruelbasa13@gmail.com</button>
+      </p>
     </div>
   </footer>
+
+  <!-- RESUME VIEWER MODAL (Opens Automatically on Click) -->
+  <div id="resume-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/75 p-2 sm:p-5 backdrop-blur-xs">
+    <div class="relative flex h-[92vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-borderWarm bg-paper shadow-2xl">
+      <!-- Top Controls Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-borderWarm bg-cream px-4 py-3 sm:px-6">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex h-2.5 w-2.5 rounded-full bg-accent"></span>
+          <h3 class="font-display text-sm font-bold text-ink sm:text-base">Noruel A. Basa — Updated Resume (2026)</h3>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="resume-tab-formatted" onclick="switchResumeView('formatted')" class="rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-white transition-colors">
+            Interactive View
+          </button>
+          <button id="resume-tab-pdf" onclick="switchResumeView('pdf')" class="rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs font-semibold text-muted hover:text-ink transition-colors">
+            PDF File View
+          </button>
+
+          <!-- Print / Save as PDF -->
+          <button onclick="window.print()" class="inline-flex items-center gap-1.5 rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs font-semibold text-ink hover:border-accent hover:text-accent transition-colors">
+            <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+            Print / Save PDF
+          </button>
+
+          <!-- Attach local PDF file anytime -->
+          <label class="cursor-pointer inline-flex items-center gap-1.5 rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs font-semibold text-ink hover:bg-stone-100 transition-colors" title="Preview a local PDF file">
+            <svg class="h-3.5 w-3.5 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+            <span>Attach PDF</span>
+            <input type="file" accept="application/pdf" class="hidden" onchange="handleResumePdfUpload(event)" />
+          </label>
+
+          <button onclick="closeResumeModal()" aria-label="Close resume viewer" class="ml-1 rounded-lg p-1.5 text-muted hover:bg-paper hover:text-ink">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Resume Viewport -->
+      <div class="flex-1 overflow-y-auto bg-stone-200/75 p-3 sm:p-6">
+        <!-- View 1: Clean Formatted Resume Document (Immediate Zero-Dependency Render) -->
+        <div id="resume-formatted-view" class="mx-auto max-w-4xl">
+          <div id="resume-printable-sheet" class="rounded-xl border border-stone-300 bg-white p-6 shadow-lg sm:p-10 text-ink">
+            <!-- Header -->
+            <div class="border-b-2 border-ink pb-5">
+              <h2 class="font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+                NORUEL A. BASA
+              </h2>
+              <p class="mt-1 text-xs font-bold uppercase tracking-wider text-accent sm:text-sm">
+                IT &amp; Administrative Specialist | Social Media Manager | Multimedia &amp; Compliance Administrator
+              </p>
+              <div class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted">
+                <span>Valladolid, Negros Island Region, Philippines</span>
+                <span>·</span>
+                <span>09478445656</span>
+                <span>·</span>
+                <a href="mailto:med.noruelbasa@gmail.com" class="font-medium text-ink underline">med.noruelbasa@gmail.com</a>
+              </div>
+              <div class="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-xs">
+                <a href="https://norueeel.github.io/NAB-portfolio/" target="_blank" rel="noopener noreferrer" class="font-semibold text-accent hover:underline">
+                  Master Portfolio: norueeel.github.io/NAB-portfolio ↗
+                </a>
+                <a href="https://norueeel.github.io/Social-Media-Manager-Portfolio---Noruel-A.-Basa/" target="_blank" rel="noopener noreferrer" class="font-semibold text-accent hover:underline">
+                  SMM Portfolio ↗
+                </a>
+              </div>
+            </div>
+
+            <!-- Professional Summary -->
+            <div class="mt-5">
+              <h4 class="font-display text-xs font-extrabold uppercase tracking-widest text-ink border-b border-borderWarm pb-1">
+                Professional Summary
+              </h4>
+              <p class="mt-2.5 text-xs leading-relaxed text-stone-700 sm:text-[13px]">
+                Multifaceted IT Specialist, Social Media Manager &amp; Short-Form Content Strategist, and Compliance Administrator balancing technical operations, CRM systems management (HubSpot, GoHighLevel, and Pipedrive), regulatory compliance, and conversion-focused digital content. Proven track record in securing EMB-DENR permits (including Hazardous Waste Generator's IDs), conducting resource management compliance (GEMP/DOE), and facilitating university-wide audits. As a Social Media Manager and Content Strategist, helps businesses and consumer brands build consistent audience engagement, scroll-stopping visual identity, and predictable content pipelines through high-retention CapCut Pro Reels with 3-second hooks, modular Canva brand kits, swipeable carousel decks, and pillar-balanced Google Sheets and Trello content calendars across Facebook, Instagram, and TikTok.
+              </p>
+            </div>
+
+            <!-- Professional Experience -->
+            <div class="mt-6">
+              <h4 class="font-display text-xs font-extrabold uppercase tracking-widest text-ink border-b border-borderWarm pb-1">
+                Professional Experience
+              </h4>
+
+              <div class="mt-3.5 space-y-4 text-xs sm:text-[13px]">
+                <!-- Role 1 -->
+                <div>
+                  <div class="flex flex-wrap items-baseline justify-between gap-2">
+                    <p class="font-bold text-ink">Project Z (Philippines) <span class="font-normal text-muted">| Owner &amp; Brand Manager</span></p>
+                    <span class="text-xs font-semibold text-accent">October 2025 – Present</span>
+                  </div>
+                  <ul class="mt-1.5 list-disc space-y-1 pl-4 text-stone-700">
+                    <li>Founded and managed an independent streetwear brand, building market equity and driving direct-to-consumer sales.</li>
+                    <li>Strategized target marketing campaigns across Facebook and Instagram to increase engagement, brand reach, and conversions.</li>
+                  </ul>
+                </div>
+
+                <!-- Role 2 -->
+                <div>
+                  <div class="flex flex-wrap items-baseline justify-between gap-2">
+                    <p class="font-bold text-ink">West Visayas State University (WVSU) - ERMO <span class="font-normal text-muted">| Admin Aide / Technical &amp; Administrative Support</span></p>
+                    <span class="text-xs font-semibold text-muted">March 2025 – August 2026</span>
+                  </div>
+                  <ul class="mt-1.5 list-disc space-y-1 pl-4 text-stone-700">
+                    <li><strong>Environmental &amp; Regulatory Compliance:</strong> Secured official Environmental Compliance Certificates (ECC) and Hazardous Waste Generator's IDs from EMB-DENR. Drafted project gap classifications, conducted technical consultation trips to EMB Region 6, and processed Pollution Control Officer (PCO) accreditations.</li>
+                    <li><strong>Energy &amp; Resource Management (GEMP/DOE):</strong> Encoded and updated university-wide fuel and electricity consumption data into the Government Energy Management Program (GEMP) portal. Served as designated technical reporting lead during DOE Spot Checks.</li>
+                    <li><strong>Zoning &amp; Land Administration:</strong> Coordinated full documentation, area computations (m² to hectares), infrastructure data standardization, and procurement budget processing for City Zoning Certification compliance.</li>
+                    <li><strong>Audit:</strong> Organized records and established a Files/Documents Matrix for audit readiness ensuring successful completion of ERMO audits.</li>
+                    <li><strong>Disaster Preparedness &amp; Event Logistics:</strong> Coordinated institutional planning for El Niño Orientation with OCD Region 6 and PAGASA, distributed environmental advisories, managed regional forum logistics, and provided AV/IT support for executive meetings.</li>
+                    <li><strong>Administrative Support:</strong> Handled data entry, scheduling, document management, reports, office coordination, inter-office correspondence, travel orders, and hiring workflows.</li>
+                  </ul>
+                </div>
+
+                <!-- Role 3 -->
+                <div>
+                  <div class="flex flex-wrap items-baseline justify-between gap-2">
+                    <p class="font-bold text-ink">Dumbo's Pet Hub and Services <span class="font-normal text-muted">| Social Media Manager / Cashier &amp; Inventory Clerk</span></p>
+                    <span class="text-xs font-semibold text-muted">February 2024 – March 2025</span>
+                  </div>
+                  <ul class="mt-1.5 list-disc space-y-1 pl-4 text-stone-700">
+                    <li>Drove local Facebook follower growth, engagement, and store inquiries by producing consistent short-form Reels featuring on-site pet and product stories.</li>
+                    <li>Edited videos in CapCut Pro using 3-second hooks, dynamic captions, and rhythmic pacing to maximize viewer retention.</li>
+                    <li>Handled point-of-sale (POS) financial transactions, balanced daily cash accounts, and audited retail inventory.</li>
+                    <li>Filmed, edited, and scheduled high-performing promotional video assets to scale community reach and local engagement.</li>
+                  </ul>
+                </div>
+
+                <!-- Role 4 -->
+                <div>
+                  <div class="flex flex-wrap items-baseline justify-between gap-2">
+                    <p class="font-bold text-ink">Freelance <span class="font-normal text-muted">| Video/Photo Editing, Graphics Design &amp; Social Media Management</span></p>
+                    <span class="text-xs font-semibold text-accent">March 2023 – Present</span>
+                  </div>
+                  <ul class="mt-1.5 list-disc space-y-1 pl-4 text-stone-700">
+                    <li>Build structured monthly content calendars with hook-driven copywriting, pillar balancing, and clear CTAs across Instagram, Facebook, and TikTok.</li>
+                    <li>Design reusable Canva brand kits and high-save carousel decks tailored to each client’s visual identity and audience niche.</li>
+                    <li>Edit short-form vertical videos and promotional Reels using CapCut Pro and Adobe Photoshop to maximize watch time and shareability.</li>
+                    <li>Manage client review pipelines in Trello and Google Workspace so every asset moves smoothly from concept to scheduled publishing.</li>
+                  </ul>
+                </div>
+
+                <!-- Role 5 -->
+                <div>
+                  <div class="flex flex-wrap items-baseline justify-between gap-2">
+                    <p class="font-bold text-ink">Ubiquity Global Services <span class="font-normal text-muted">| Service Desk Specialist</span></p>
+                    <span class="text-xs font-semibold text-muted">December 2023 – May 2024</span>
+                  </div>
+                  <ul class="mt-1.5 list-disc space-y-1 pl-4 text-stone-700">
+                    <li>Conducted hardware diagnostics, deployed critical software updates, and maintained security logs to minimize downtime.</li>
+                  </ul>
+                </div>
+
+                <!-- Role 6 -->
+                <div>
+                  <div class="flex flex-wrap items-baseline justify-between gap-2">
+                    <p class="font-bold text-ink">Next Level IT Teleservices <span class="font-normal text-muted">| Sales Agent (ISP &amp; Fire Extinguisher Maintenance Accounts)</span></p>
+                    <span class="text-xs font-semibold text-muted">April 2019 – June 2020</span>
+                  </div>
+                  <ul class="mt-1.5 list-disc space-y-1 pl-4 text-stone-700">
+                    <li>Managed outbound sales and client consultations for Internet Service Provider (ISP) and Fire Extinguisher Maintenance accounts.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Education -->
+            <div class="mt-6">
+              <h4 class="font-display text-xs font-extrabold uppercase tracking-widest text-ink border-b border-borderWarm pb-1">
+                Education
+              </h4>
+              <div class="mt-2 flex flex-wrap items-baseline justify-between gap-2 text-xs sm:text-[13px]">
+                <p class="font-bold text-ink">Bachelor of Science in Information Technology — <span class="font-normal text-stone-700">University of St. La Salle - Bacolod</span></p>
+                <span class="text-xs font-semibold text-muted">2021 – 2024</span>
+              </div>
+            </div>
+
+            <!-- Core Skills & Competencies -->
+            <div class="mt-6">
+              <h4 class="font-display text-xs font-extrabold uppercase tracking-widest text-ink border-b border-borderWarm pb-1">
+                Core Skills &amp; Competencies
+              </h4>
+              <div class="mt-2.5 grid grid-cols-1 gap-2.5 text-xs sm:grid-cols-2">
+                <div class="rounded-lg bg-cream p-3 border border-borderWarm/70">
+                  <p class="font-bold text-ink">Social Media &amp; Content Strategy</p>
+                  <p class="mt-0.5 text-stone-700">Short-Form Content Strategy, High-Retention Reels, Modular Brand Kits, Content Calendars, Hook &amp; CTA Copywriting.</p>
+                </div>
+                <div class="rounded-lg bg-cream p-3 border border-borderWarm/70">
+                  <p class="font-bold text-ink">Multimedia Production</p>
+                  <p class="mt-0.5 text-stone-700">Canva, Adobe Photoshop, CapCut Pro, Post-Production, Graphic Design, Brand Strategy.</p>
+                </div>
+                <div class="rounded-lg bg-cream p-3 border border-borderWarm/70">
+                  <p class="font-bold text-ink">Automation &amp; AI</p>
+                  <p class="mt-0.5 text-stone-700">ChatGPT, Gemini, Claude, AI Tool Integration, Automated Media Workflows, Faceless Content Production.</p>
+                </div>
+                <div class="rounded-lg bg-cream p-3 border border-borderWarm/70">
+                  <p class="font-bold text-ink">Compliance &amp; Regulatory</p>
+                  <p class="mt-0.5 text-stone-700">EMB-DENR Permits, Hazardous Waste Generator ID, ECC &amp; Amendments, Zoning Certificates, GEMP/DOE, PCO Accreditation, Audit Readiness.</p>
+                </div>
+                <div class="rounded-lg bg-cream p-3 border border-borderWarm/70">
+                  <p class="font-bold text-ink">IT, CRM &amp; Administration</p>
+                  <p class="mt-0.5 text-stone-700">HubSpot, GoHighLevel, Pipedrive, Project &amp; Task Management, Technical Support, System Admin, POS Cashiering, Inventory Audits, Procurement.</p>
+                </div>
+                <div class="rounded-lg bg-cream p-3 border border-borderWarm/70">
+                  <p class="font-bold text-ink">Productivity &amp; Data Tools</p>
+                  <p class="mt-0.5 text-stone-700">Trello, Google Workspace (Docs, Sheets, Forms, Drive, Slides), Microsoft Office (Word, Excel, PowerPoint).</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Affiliations & Character References -->
+            <div class="mt-6">
+              <h4 class="font-display text-xs font-extrabold uppercase tracking-widest text-ink border-b border-borderWarm pb-1">
+                Professional Affiliations &amp; References
+              </h4>
+              <p class="mt-2 text-xs font-semibold text-accent">
+                Affiliation: Member, Philippine Institute of Cyber Security Professionals (PICSPro)
+              </p>
+
+              <div class="mt-3 grid grid-cols-1 gap-2.5 text-xs sm:grid-cols-2 lg:grid-cols-3">
+                <div class="rounded-lg border border-borderWarm p-2.5">
+                  <p class="font-bold text-ink">Gerick H. Barrera</p>
+                  <p class="text-muted">Proprietor, Dumbo's Pet Hub and Services</p>
+                  <p class="mt-0.5 text-stone-700">+6583637046 · dumbo.gerick2024@gmail.com</p>
+                </div>
+                <div class="rounded-lg border border-borderWarm p-2.5">
+                  <p class="font-bold text-ink">Gerard L. Ibanez</p>
+                  <p class="text-muted">Project Development Officer III / Head, CPPO, WVSU</p>
+                  <p class="mt-0.5 text-stone-700">09774071050 · cppo@wvsu.edu.ph</p>
+                </div>
+                <div class="rounded-lg border border-borderWarm p-2.5">
+                  <p class="font-bold text-ink">Gems Manuel R. Cañones</p>
+                  <p class="text-muted">Head, Service Desk, Ubiquity Global Services</p>
+                  <p class="mt-0.5 text-stone-700">09274959944 · mackycanones@gmail.com</p>
+                </div>
+                <div class="rounded-lg border border-borderWarm p-2.5">
+                  <p class="font-bold text-ink">Maria Lea Escantilla-Lebuna, ENP, Ph.D.</p>
+                  <p class="text-muted">Director, ERMO, West Visayas State University</p>
+                  <p class="mt-0.5 text-stone-700">09956704461 · ermo@wvsu.edu.ph</p>
+                </div>
+                <div class="rounded-lg border border-borderWarm p-2.5">
+                  <p class="font-bold text-ink">Reymund B. Flores, DPA</p>
+                  <p class="text-muted">Professor &amp; Director, UPDO, WVSU</p>
+                  <p class="mt-0.5 text-stone-700">09985321352 · reymund.flores@wvsu.edu.ph</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 2: Embedded PDF File Viewer -->
+        <div id="resume-pdf-view" class="hidden mx-auto h-full max-w-4xl flex-col">
+          <div class="mb-2 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-borderWarm bg-paper px-4 py-2 text-xs text-muted">
+            <span>Looking for <code class="font-mono text-ink">Basa, Noruel A. - Updated Resume 2026.pdf</code> in your site root, or any attached PDF.</span>
+            <a id="resume-pdf-download-link" href="Basa%2C%20Noruel%20A.%20-%20Updated%20Resume 2026.pdf" download="Basa, Noruel A. - Updated Resume 2026.pdf" class="font-semibold text-accent hover:underline">
+              Download PDF ↓
+            </a>
+          </div>
+          <iframe
+            id="resume-pdf-iframe"
+            src="Basa%2C%20Noruel%20A.%20-%20Updated%20Resume%202026.pdf"
+            title="Noruel A. Basa Updated Resume 2026 PDF"
+            class="h-[72vh] w-full flex-1 rounded-xl border border-borderWarm bg-white shadow-lg"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Case Breakdown Modal -->
   <div id="case-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/60 p-4 backdrop-blur-xs">
@@ -652,7 +948,7 @@
     </div>
   </div>
 
-  <!-- Direct Link Customizer Modal (Lets Noruel paste direct Google Sheets / Canva URLs anytime) -->
+  <!-- Direct Link Customizer Modal -->
   <div id="link-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/60 p-4 backdrop-blur-xs">
     <div class="relative flex max-h-[85vh] w-full max-w-2xl flex-col rounded-2xl border border-borderWarm bg-paper p-6 shadow-2xl">
       <div class="flex items-start justify-between gap-4 border-b border-borderWarm pb-4">
@@ -690,7 +986,6 @@
   <!-- Certificate Lightbox Modal -->
   <div id="cert-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/75 p-3 sm:p-6 backdrop-blur-xs">
     <div class="relative flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-borderWarm bg-paper shadow-2xl">
-      <!-- Top Controls Bar -->
       <div class="flex flex-wrap items-center justify-between gap-3 border-b border-borderWarm bg-cream px-5 py-3.5">
         <div class="flex items-center gap-2">
           <span class="inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500"></span>
@@ -698,7 +993,6 @@
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
-          <!-- Switch between both certificates directly inside modal -->
           <button id="tab-cert-smm" onclick="openCertificateModal('smm')" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors">
             SMM Course
           </button>
@@ -706,7 +1000,6 @@
             Ultimate VA
           </button>
 
-          <!-- Upload custom image/PDF file option -->
           <label class="cursor-pointer inline-flex items-center gap-1.5 rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs font-semibold text-ink hover:bg-stone-100 transition-colors" title="Attach your local JPG, PNG, or PDF certificate file">
             <svg class="h-3.5 w-3.5 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
             <span id="cert-upload-label">Attach File</span>
@@ -723,28 +1016,20 @@
         </div>
       </div>
 
-      <!-- Certificate Viewport -->
       <div class="flex-1 overflow-y-auto bg-stone-200/70 p-4 sm:p-8 flex items-center justify-center">
-        <!-- Uploaded custom file preview (hidden by default unless user uploads) -->
         <div id="cert-uploaded-preview" class="hidden w-full max-w-3xl overflow-hidden rounded-xl border border-borderWarm bg-white shadow-lg"></div>
 
         <!-- Replica 1: Social Media Management Course (The Social Armi) -->
         <div id="cert-render-smm" class="hidden w-full max-w-3xl overflow-hidden rounded-xl border border-stone-300 bg-white shadow-xl aspect-[1.414/1] relative select-none">
-          <!-- Top-left black geometric block -->
           <div class="absolute top-0 left-0 h-[37%] w-[78%] bg-[#0B0B0C]" style="clip-path: polygon(0 0, 100% 0, 91% 100%, 0 100%);"></div>
-          <!-- Magenta & deep purple diagonal accents -->
           <div class="absolute top-0 left-[64%] h-[35%] w-7 bg-[#C82A9B] -skew-x-12 rounded-b-full"></div>
           <div class="absolute top-0 left-[68.5%] h-[29%] w-7 bg-[#6E0D57] -skew-x-12 rounded-b-full"></div>
-          <!-- Left-side black & magenta ribbon -->
           <div class="absolute top-[36%] left-0 h-[30%] w-[15%] bg-[#0B0B0C]" style="clip-path: polygon(0 0, 100% 0, 72% 100%, 0 100%);"></div>
           <div class="absolute top-[36%] left-[12.5%] h-[30%] w-3.5 bg-[#C82A9B] -skew-x-12"></div>
           <div class="absolute top-[49%] left-[13%] h-[11%] w-[14%] bg-[#6E0D57]" style="clip-path: polygon(0 0, 100% 0, 82% 100%, 0 100%);"></div>
-          <!-- Bottom-right purple corner triangle -->
           <div class="absolute bottom-0 right-0 h-[30%] w-[12%] bg-[#6E0D57]" style="clip-path: polygon(100% 0, 0 100%, 100% 100%);"></div>
 
-          <!-- Certificate Content Layer -->
           <div class="relative z-10 flex h-full flex-col justify-between p-6 sm:p-10">
-            <!-- Header Row -->
             <div class="flex items-start justify-between">
               <div class="pt-1 sm:pt-2 text-white">
                 <h4 class="font-display text-2xl sm:text-4xl md:text-[2.6rem] font-extrabold tracking-tight leading-none">
@@ -755,7 +1040,6 @@
                 </p>
               </div>
 
-              <!-- The Social Armi Brand Mark -->
               <div class="flex flex-col items-center pt-1">
                 <div class="relative h-10 w-12 sm:h-12 sm:w-14">
                   <div class="absolute top-0 left-1 h-8 w-9 sm:h-9 sm:w-11 -skew-x-12 rounded-sm bg-[#E028A8]/90"></div>
@@ -767,7 +1051,6 @@
               </div>
             </div>
 
-            <!-- Recipient & Course Body -->
             <div class="ml-[22%] sm:ml-[28%] pr-4 my-auto pt-4">
               <p class="text-xs sm:text-sm font-medium text-stone-700">This Certificate is Presented to :</p>
               <p class="mt-2 sm:mt-3 font-serif text-lg sm:text-2xl md:text-[1.7rem] font-bold tracking-wide text-ink">
@@ -781,7 +1064,6 @@
               </p>
             </div>
 
-            <!-- Instructor Signature Footer -->
             <div class="flex items-end justify-between">
               <div class="w-44 sm:w-56 text-center">
                 <svg class="mx-auto h-8 sm:h-10 w-28 text-ink" viewBox="0 0 160 55" fill="none" stroke="currentColor" stroke-width="1.6">
@@ -798,12 +1080,10 @@
 
         <!-- Replica 2: Ultimate Virtual Assistant Course (Kurso.ph) -->
         <div id="cert-render-va" class="hidden w-full max-w-3xl overflow-hidden rounded-xl border-2 border-[#1E3A5F]/20 bg-[#FCFBF7] shadow-xl aspect-[1.414/1] relative select-none">
-          <!-- Subtle classical inner frame -->
           <div class="absolute inset-3 sm:inset-5 rounded-lg border border-[#C5A059]/60 pointer-events-none"></div>
           <div class="absolute inset-4 sm:inset-6 rounded-md border border-[#1E3A5F]/15 pointer-events-none"></div>
 
           <div class="relative z-10 flex h-full flex-col items-center justify-between px-6 py-7 sm:px-14 sm:py-10 text-center">
-            <!-- Header -->
             <div>
               <div class="inline-flex items-center gap-2 rounded-full bg-[#1E3A5F] px-3.5 py-1 text-[10px] sm:text-xs font-extrabold tracking-[0.22em] text-white">
                 KURSO PH
@@ -816,7 +1096,6 @@
               </p>
             </div>
 
-            <!-- Recipient & Course Details -->
             <div class="max-w-xl">
               <p class="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-stone-500">
                 THIS CERTIFICATE IS PROUDLY PRESENTED TO
@@ -834,14 +1113,12 @@
               </div>
             </div>
 
-            <!-- Signature & Verified Seal Footer -->
             <div class="flex w-full items-end justify-between pt-2 px-2 sm:px-6">
               <div class="text-left">
                 <span class="font-display text-xs sm:text-sm font-extrabold tracking-wider text-[#1E3A5F]">KURSO.PH</span>
                 <p class="text-[9px] sm:text-[10px] text-stone-500">Official Digital Credential</p>
               </div>
 
-              <!-- Verified Seal -->
               <div class="flex flex-col items-center">
                 <div class="flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full border-2 border-[#C5A059] bg-[#1E3A5F] text-white shadow-md">
                   <div class="text-center leading-tight">
@@ -851,7 +1128,6 @@
                 </div>
               </div>
 
-              <!-- Founder Signature -->
               <div class="w-40 sm:w-48 text-center">
                 <svg class="mx-auto h-7 sm:h-9 w-28 text-[#1E3A5F]" viewBox="0 0 160 50" fill="none" stroke="currentColor" stroke-width="1.7">
                   <path d="M18 36 C32 10, 48 12, 42 35 C55 22, 72 18, 76 33 C88 20, 112 16, 138 26" stroke-linecap="round"/>
@@ -866,7 +1142,6 @@
         </div>
       </div>
 
-      <!-- Bottom Verification Bar -->
       <div class="flex flex-wrap items-center justify-between gap-2 border-t border-borderWarm bg-cream px-5 py-3 text-xs text-muted">
         <span id="cert-footer-meta">Verified completion credential for Noruel A. Basa</span>
         <span class="text-[11px]">Tip: You can attach your original JPG/PDF file anytime via "Attach File".</span>
@@ -876,9 +1151,8 @@
 
   <script>
     const DEFAULT_HUB_URL = 'https://basanoruelporfolio.my.canva.site/creative-portfolio-nab';
-    const STORAGE_KEY = 'nab_smm_custom_links_v3';
+    const STORAGE_KEY = 'nab_smm_custom_links_v4';
 
-    // All 16 Social Media Artifacts with exact direct URLs wired in
     const ARTIFACTS = [
       {
         id: 'reels-showcase',
@@ -931,6 +1205,32 @@
         execution: 'Produced vertical edits tailored for mobile watch time—combining clean cuts, b-roll layering, and clear end-screen CTAs.',
         outcome: 'Ready-to-deploy editing styles adaptable to personal brands, e-commerce products, and service businesses.',
         tools: 'CapCut Pro, Post-Production Audio & Color'
+      },
+      {
+        id: 'metro-mobility-calendar-analytics',
+        title: 'Metro Mobility — Content Calendar & Analytics Dashboard',
+        category: 'calendars',
+        categoryLabel: 'Calendar & Analytics',
+        platform: 'Interactive Web App',
+        niche: 'Urban Mobility & EV Tech',
+        defaultUrl: 'https://norueeel.github.io/Metro-Mobility-Content-Calendar-Analytics-Dashboard/',
+        goal: 'Unify editorial content scheduling with real-time social KPI tracking so stakeholders can plan campaigns and measure channel ROI in one hub.',
+        execution: 'Built an interactive content calendar and analytics dashboard featuring pillar breakdowns, post scheduling, engagement rate tracking, and cross-platform performance metrics.',
+        outcome: 'Streamlined content planning and executive reporting by connecting daily publishing workflows directly to actionable growth insights.',
+        tools: 'Interactive Dashboard, Content Strategy, Social KPI Analytics'
+      },
+      {
+        id: 'monthly-calendars-trello-hub',
+        title: 'Monthly Content Calendars & Trello Production Hub',
+        category: 'calendars',
+        categoryLabel: 'Calendar & Workflow',
+        platform: 'Google Sheets & Trello',
+        niche: 'Multi-Client Editorial & Ops',
+        defaultUrl: 'https://trello.com/b/IrJIZ46p',
+        goal: 'Eliminate random posting and give clients full clarity on upcoming hooks, visuals, captions, and campaign goals.',
+        execution: 'Created structured Google Sheets content calendars paired with a stage-gated Trello production board tracking every post from brief to approval and scheduling.',
+        outcome: 'Reliable, on-time publishing with effortless client sign-offs across recurring social campaigns.',
+        tools: 'Google Sheets, Trello, Meta Business Suite'
       },
       {
         id: 'verdant-calendar',
@@ -1074,23 +1374,9 @@
         execution: 'Designed illustrated/photo-led multi-slide tips with clear visual pacing and community prompts.',
         outcome: 'Sparked organic comment conversations and shareable value for pet parents.',
         tools: 'Canva, Community Engagement Design'
-      },
-      {
-        id: 'trello-workflow-hub',
-        title: 'Client Operations & Content Production Hub',
-        category: 'workflow',
-        categoryLabel: 'Workflow & Ops',
-        platform: 'Trello Live Board',
-        niche: 'Agency & Multi-Client Management',
-        defaultUrl: 'https://trello.com/b/IrJIZ46p',
-        goal: 'Keep ideation, scripting, design, client review, and scheduling organized with zero dropped tasks.',
-        execution: 'Built a stage-gated Kanban pipeline (Backlog → In Production → Client Review → Approved → Scheduled) with checklists and due dates.',
-        outcome: 'Transparent project tracking that reassures founders and teams that every deliverable stays on deadline.',
-        tools: 'Trello, SOP Checklists, Client Review Pipeline'
       }
     ];
 
-    // Extra modal breakdown definitions for the 3 "Start Here" cards
     const FEATURED_MODALS = {
       'brand-carousel-system': {
         badge: 'Start Here · 02 · Brand Kits & Carousels',
@@ -1101,16 +1387,6 @@
         outcome: 'Cuts design turnaround time while keeping feeds visually unified and conversion-ready.',
         tools: 'Canva, Adobe Photoshop, Carousel Copywriting',
         linkKey: 'ember-brand-kit'
-      },
-      'calendar-workflow': {
-        badge: 'Start Here · 03 · Content Calendars & Ops',
-        title: 'Monthly Content Calendars & Trello Production Hub',
-        subtitle: 'Google Sheets Editorial Systems + Trello Approval Pipeline',
-        goal: 'Eliminate random posting and give clients full clarity on upcoming hooks, visuals, captions, and campaign goals.',
-        execution: 'Created structured Google Sheets calendars paired with a Trello production board tracking every post from brief to approval and scheduling.',
-        outcome: 'Reliable, on-time publishing with effortless client sign-offs.',
-        tools: 'Google Sheets, Trello, Meta Business Suite',
-        linkKey: 'verdant-calendar'
       }
     };
 
@@ -1171,7 +1447,6 @@
         `;
       }).join('');
 
-      // Sync top "Start Here" direct links too
       document.querySelectorAll('[data-artifact-link]').forEach(el => {
         const key = el.getAttribute('data-artifact-link');
         el.setAttribute('href', getArtifactUrl(key));
@@ -1190,6 +1465,59 @@
         renderArtifacts(btn.getAttribute('data-filter'));
       });
     });
+
+    // Resume Modal Logic
+    let uploadedResumePdfUrl = null;
+
+    function openResumeModal(mode = 'formatted') {
+      const modal = document.getElementById('resume-modal');
+      switchResumeView(mode);
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeResumeModal() {
+      const modal = document.getElementById('resume-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function switchResumeView(mode) {
+      const formattedView = document.getElementById('resume-formatted-view');
+      const pdfView = document.getElementById('resume-pdf-view');
+      const tabFormatted = document.getElementById('resume-tab-formatted');
+      const tabPdf = document.getElementById('resume-tab-pdf');
+
+      if (mode === 'pdf') {
+        formattedView.classList.add('hidden');
+        pdfView.classList.remove('hidden');
+        pdfView.classList.add('flex');
+        tabPdf.className = 'rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-white transition-colors';
+        tabFormatted.className = 'rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs font-semibold text-muted hover:text-ink transition-colors';
+      } else {
+        pdfView.classList.add('hidden');
+        pdfView.classList.remove('flex');
+        formattedView.classList.remove('hidden');
+        tabFormatted.className = 'rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-white transition-colors';
+        tabPdf.className = 'rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs font-semibold text-muted hover:text-ink transition-colors';
+      }
+    }
+
+    function handleResumePdfUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      if (uploadedResumePdfUrl) {
+        URL.revokeObjectURL(uploadedResumePdfUrl);
+      }
+      uploadedResumePdfUrl = URL.createObjectURL(file);
+      document.getElementById('resume-pdf-iframe').src = uploadedResumePdfUrl;
+      const dl = document.getElementById('resume-pdf-download-link');
+      dl.href = uploadedResumePdfUrl;
+      dl.download = file.name;
+      event.target.value = '';
+      switchResumeView('pdf');
+      showToast(`Loaded ${file.name}`);
+    }
 
     // Case Breakdown Modal
     function openCaseModal(id) {
@@ -1278,7 +1606,7 @@
       showToast('Reset to default portfolio hub links.');
     }
 
-    // Copy Email Helper (uses execCommand fallback for iframe compatibility)
+    // Copy Email Helper
     function copyEmail() {
       const email = 'noruelbasa13@gmail.com';
       const tempInput = document.createElement('input');
@@ -1305,12 +1633,16 @@
     // Close modals on backdrop click or Escape
     window.addEventListener('keydown', e => {
       if (e.key === 'Escape') {
+        closeResumeModal();
         closeCaseModal();
         closeLinkManager();
         closeCertificateModal();
       }
     });
 
+    document.getElementById('resume-modal').addEventListener('click', e => {
+      if (e.target.id === 'resume-modal') closeResumeModal();
+    });
     document.getElementById('case-modal').addEventListener('click', e => {
       if (e.target.id === 'case-modal') closeCaseModal();
     });
@@ -1323,7 +1655,7 @@
 
     // Certificate Lightbox Logic
     let activeCertType = 'smm';
-    const uploadedCertificates = {}; // In-memory storage for attached JPG/PNG/PDF files
+    const uploadedCertificates = {};
 
     function openCertificateModal(type) {
       activeCertType = type;
@@ -1337,7 +1669,6 @@
       const header = document.getElementById('cert-modal-header');
       const footerMeta = document.getElementById('cert-footer-meta');
 
-      // Style active tab
       if (type === 'smm') {
         tabSmm.className = 'rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-white transition-colors';
         tabVa.className = 'rounded-lg border border-borderWarm bg-paper px-3 py-1.5 text-xs font-semibold text-muted hover:text-ink transition-colors';
@@ -1350,7 +1681,6 @@
         footerMeta.textContent = 'Certificate ID: KP-10954955424056 · Issued Dec 04, 2026 · Signed by Coach Rene Paolo';
       }
 
-      // Check if user attached a custom file for this certificate
       const customFile = uploadedCertificates[type];
       if (customFile) {
         smmRender.classList.add('hidden');

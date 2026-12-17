@@ -137,7 +137,7 @@
             <!-- Primary CTAs -->
             <div class="mt-8 flex flex-wrap items-center gap-3">
               <a href="#start-here" class="inline-flex items-center gap-2 rounded-xl bg-ink px-5 py-3.5 text-sm font-semibold text-white shadow-sm hover:bg-accent transition-colors">
-                Start Here: 3 Featured Proof Pieces
+                Start Here: 4 Featured Proof Pieces
                 <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
               </a>
 
@@ -198,7 +198,7 @@
       </div>
     </section>
 
-    <!-- START HERE: 3 Featured Proof Pieces (Goal -> Execution -> Outcome/Takeaway) -->
+    <!-- START HERE: 4 Featured Proof Pieces (Goal -> Execution -> Outcome/Takeaway) -->
     <section id="start-here" class="py-16 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
@@ -207,15 +207,15 @@
               Start Here — Quick Evaluation
             </span>
             <h2 class="mt-3 font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
-              3 Core Proof Pieces
+              4 Core Proof Pieces
             </h2>
             <p class="mt-2 max-w-2xl text-sm text-muted sm:text-base">
-              Short on time? Review one flagship example from each core discipline—short-form video, visual brand systems, and content planning &amp; analytics—structured by Goal, Execution, and Takeaway.
+              Short on time? Review one flagship example from each core discipline—short-form video, visual brand systems, content planning &amp; analytics, and social studio execution—structured by Goal, Execution, and Takeaway.
             </p>
           </div>
         </div>
 
-        <div class="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
+        <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
           <!-- Proof Piece 1: Short-Form Video / Reels -->
           <article class="card-lift flex flex-col justify-between rounded-2xl border border-borderWarm bg-paper p-6 sm:p-7">
             <div>
@@ -369,6 +369,51 @@
                 Open Live Dashboard ↗
               </a>
               <button onclick="openCaseModal('metro-mobility-calendar-analytics')" class="inline-flex items-center justify-center rounded-xl border border-borderWarm px-3.5 py-2.5 text-xs font-semibold text-ink hover:bg-cream transition-colors">
+                Notes
+              </button>
+            </div>
+          </article>
+
+          <!-- Proof Piece 4: Wadmore Social Studio -->
+          <article class="card-lift flex flex-col justify-between rounded-2xl border border-borderWarm bg-paper p-6 sm:p-7">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg bg-accentSoft px-2.5 py-1 text-xs font-bold text-accent">04 · Social Studio Showcase</span>
+                <span class="text-xs font-medium text-muted">Web · Creative System</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-ink">
+                Wadmore Social Studio
+              </h3>
+              <p class="mt-1 text-xs font-medium text-muted">Social Media Studio Showcase &amp; Campaign Direction</p>
+
+              <div class="mt-5 space-y-3.5 border-t border-borderWarm pt-4 text-sm">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">Goal</span>
+                  <p class="mt-0.5 text-muted leading-relaxed">
+                    Build a cohesive, conversion-focused social studio showcase designed to present brand direction, content frameworks, and campaign workflows in one interactive hub.
+                  </p>
+                </div>
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-ink">Execution</span>
+                  <p class="mt-0.5 text-muted leading-relaxed">
+                    Developed the visual system, structured service/content presentation, and deployed a live GitHub Pages showcase highlighting end-to-end creative execution.
+                  </p>
+                </div>
+                <div class="rounded-xl bg-cream p-3.5 border border-borderWarm/70">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-accent">Outcome &amp; Takeaway</span>
+                  <p class="mt-0.5 text-xs font-medium text-ink leading-relaxed">
+                    Demonstrates end-to-end social media execution—from brand positioning and visual design to polished live web deployment.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 flex items-center gap-2.5 pt-2">
+              <a href="https://norueeel.github.io/Wadmore-Social-Studio/" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-ink px-4 py-2.5 text-xs font-semibold text-white hover:bg-accent transition-colors">
+                Open Live Studio ↗
+              </a>
+              <button onclick="openCaseModal('wadmore-social-studio')" class="inline-flex items-center justify-center rounded-xl border border-borderWarm px-3.5 py-2.5 text-xs font-semibold text-ink hover:bg-cream transition-colors">
                 Notes
               </button>
             </div>
@@ -901,7 +946,7 @@
           </div>
           <iframe
             id="resume-pdf-iframe"
-            src="Basa%2C%20Noruel%20A.%20-%20Updated%20Resume%202026.pdf"
+            src="Basa%2C%20Noruel%20A.%20-%20Updated%20Resume 2026.pdf"
             title="Noruel A. Basa Updated Resume 2026 PDF"
             class="h-[72vh] w-full flex-1 rounded-xl border border-borderWarm bg-white shadow-lg"
           ></iframe>
@@ -1387,6 +1432,16 @@
         outcome: 'Cuts design turnaround time while keeping feeds visually unified and conversion-ready.',
         tools: 'Canva, Adobe Photoshop, Carousel Copywriting',
         linkKey: 'ember-brand-kit'
+      },
+      'wadmore-social-studio': {
+        badge: 'Start Here · 04 · Social Studio Showcase',
+        title: 'Wadmore Social Studio',
+        subtitle: 'Social Media Studio Showcase & Campaign Direction',
+        goal: 'Build a cohesive, conversion-focused social studio showcase designed to present brand direction, content frameworks, and campaign workflows in one interactive hub.',
+        execution: 'Developed the visual system, structured service/content presentation, and deployed a live GitHub Pages showcase highlighting end-to-end creative execution.',
+        outcome: 'Demonstrates end-to-end social media execution—from brand positioning and visual design to polished live web deployment.',
+        tools: 'Visual Brand System, Content Strategy, Web Showcase (GitHub Pages)',
+        linkKey: 'wadmore-social-studio'
       }
     };
 
